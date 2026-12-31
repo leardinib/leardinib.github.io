@@ -338,7 +338,7 @@ form .btn{border-color:var(--preto);justify-self:start}
         <span class="valor">R$ 1,98</span>
         <span class="por">por disparo</span>
         <ul>
-          <li>500, 1.000 ou até 2.000 disparos por dia</li>
+          <li>De 50 até 2.000 disparos por dia</li>
           <li>Qualquer finalidade pelo mesmo valor</li>
           <li>Conversa e registro no CRM</li>
         </ul>
@@ -346,7 +346,7 @@ form .btn{border-color:var(--preto);justify-self:start}
       <div class="calc">
         <div>
           <label class="t" for="carteira-tamanho">Proprietários na sua lista</label>
-          <input type="number" id="carteira-tamanho" min="1" step="1" value="2000" inputmode="numeric">
+          <input type="number" id="carteira-tamanho" min="50" step="1" value="2000" inputmode="numeric">
         </div>
         <dl class="saida" aria-live="polite">
           <div><dt>Primeiro disparo</dt><dd id="s-total">R$ 3.960,00</dd></div>
@@ -490,7 +490,7 @@ form .btn{border-color:var(--preto);justify-self:start}
   var tam = document.getElementById('carteira-tamanho');
   function calcular(){
     var vol = 2000;
-    var n = Math.max(0, Math.floor(+tam.value || 0));
+    var n = Math.max(50, Math.floor(+tam.value || 0));
     var dias = n ? Math.ceil(n / vol) : 0;
     document.getElementById('s-total').textContent = brl.format(n * PRECO);
     document.getElementById('s-registros').textContent = n.toLocaleString('pt-BR');
