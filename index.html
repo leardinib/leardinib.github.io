@@ -344,14 +344,6 @@ form .btn{border-color:var(--preto);justify-self:start}
         </ul>
       </div>
       <div class="calc">
-        <fieldset>
-          <legend>Disparos por dia</legend>
-          <div class="volumes">
-            <label><input type="radio" name="volume" id="vol-500" value="500"><span>500</span></label>
-            <label><input type="radio" name="volume" id="vol-1000" value="1000" checked><span>1.000</span></label>
-            <label><input type="radio" name="volume" id="vol-2000" value="2000"><span>2.000</span></label>
-          </div>
-        </fieldset>
         <div>
           <label class="t" for="carteira-tamanho">Proprietários na sua lista</label>
           <input type="number" id="carteira-tamanho" min="1" step="1" value="2000" inputmode="numeric">
@@ -497,14 +489,13 @@ form .btn{border-color:var(--preto);justify-self:start}
   var brl = new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
   var tam = document.getElementById('carteira-tamanho');
   function calcular(){
-    var vol = +document.querySelector('input[name=volume]:checked').value;
+    var vol = 2000;
     var n = Math.max(0, Math.floor(+tam.value || 0));
     var dias = n ? Math.ceil(n / vol) : 0;
     document.getElementById('s-dia').textContent = brl.format(vol * PRECO);
     document.getElementById('s-total').textContent = brl.format(n * PRECO);
     document.getElementById('s-dias').textContent = dias + (dias === 1 ? ' dia' : ' dias');
   }
-  document.querySelectorAll('input[name=volume]').forEach(function(r){ r.addEventListener('change', calcular); });
   tam.addEventListener('input', calcular);
   calcular();
 
