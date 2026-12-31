@@ -338,7 +338,7 @@ form .btn{border-color:var(--preto);justify-self:start}
         <span class="valor">R$ 1,98</span>
         <span class="por">por envio</span>
         <ul>
-          <li>De 10 até 2.000 envios por dia</li>
+          <li>De 100 até 2.000 envios por dia</li>
           <li>O Agente entende a conversa com o seu contato</li>
           <li>Registra as atualizações no CRM</li>
         </ul>
@@ -346,7 +346,7 @@ form .btn{border-color:var(--preto);justify-self:start}
       <div class="calc">
         <div>
           <label class="t" for="carteira-tamanho">Contatos na sua lista</label>
-          <input type="number" id="carteira-tamanho" min="10" step="1" value="2000" inputmode="numeric">
+          <input type="number" id="carteira-tamanho" min="100" step="1" value="2000" inputmode="numeric">
         </div>
         <dl class="saida" aria-live="polite">
           <div><dt>Preço do envio</dt><dd id="s-total">R$ 3.960,00</dd></div>
@@ -490,7 +490,7 @@ form .btn{border-color:var(--preto);justify-self:start}
   var tam = document.getElementById('carteira-tamanho');
   function calcular(){
     var vol = 2000;
-    var n = Math.max(10, Math.floor(+tam.value || 0));
+    var n = Math.max(100, Math.floor(+tam.value || 0));
     var dias = n ? Math.ceil(n / vol) : 0;
     document.getElementById('s-total').textContent = brl.format(n * PRECO);
     document.getElementById('s-registros').textContent = n.toLocaleString('pt-BR');
