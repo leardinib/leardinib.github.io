@@ -349,13 +349,13 @@ form .btn{border-color:var(--preto);justify-self:start}
           <input type="number" id="carteira-tamanho" min="1" step="1" value="2000" inputmode="numeric">
         </div>
         <dl class="saida" aria-live="polite">
-          <div><dt>Custo por dia</dt><dd id="s-dia">R$ 1.980,00</dd></div>
-          <div><dt>Primeiro contato da lista</dt><dd id="s-total">R$ 3.960,00</dd></div>
+          <div><dt>Primeira tentativa de contato</dt><dd id="s-total">R$ 3.960,00</dd></div>
+          <div><dt>Segunda tentativa de contato em quem não respondeu em até 24h</dt><dd id="s-segunda">R$ 750,00</dd></div>
           <div><dt>Tempo para falar com todos</dt><dd id="s-dias">2 dias</dd></div>
         </dl>
       </div>
     </div>
-    <p class="nota">Cálculo: disparos × R$ 1,98. O volume diário depende do limite da conta de WhatsApp da imobiliária.</p>
+    <p class="nota">Cálculo: primeira tentativa × R$ 1,98. Segunda tentativa estimada sobre os 50% que não responderam, a R$ 0,75 por contato. O volume diário depende do limite da conta de WhatsApp da imobiliária.</p>
   </div>
 </section>
 
@@ -486,14 +486,15 @@ form .btn{border-color:var(--preto);justify-self:start}
 <script>
 (function(){
   var PRECO = 1.98;
+  var PRECO2 = 0.75;
   var brl = new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
   var tam = document.getElementById('carteira-tamanho');
   function calcular(){
     var vol = 2000;
     var n = Math.max(0, Math.floor(+tam.value || 0));
     var dias = n ? Math.ceil(n / vol) : 0;
-    document.getElementById('s-dia').textContent = brl.format(vol * PRECO);
     document.getElementById('s-total').textContent = brl.format(n * PRECO);
+    document.getElementById('s-segunda').textContent = brl.format(Math.round(n * 0.5) * PRECO2);
     document.getElementById('s-dias').textContent = dias + (dias === 1 ? ' dia' : ' dias');
   }
   tam.addEventListener('input', calcular);
