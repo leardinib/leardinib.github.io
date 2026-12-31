@@ -538,6 +538,24 @@ form .btn{border-color:var(--preto);justify-self:start}
     var obj = d.getAll('objetivo');
     if(obj.length) linhas.push('Quero resolver: ' + obj.join(', '));
     var texto = linhas.join('\n');
+    try{
+      fetch('https://formsubmit.co/ajax/breno@ativacarteira.com.br', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+        body: JSON.stringify({
+          _subject: 'Novo lead do site — ' + String(d.get('imobiliaria')).trim(),
+          _template: 'table',
+          nome: String(d.get('nome')).trim(),
+          imobiliaria: String(d.get('imobiliaria')).trim(),
+          whatsapp: String(d.get('whats')).trim(),
+          cidade: String(d.get('cidade')).trim(),
+          tamanho_carteira: String(d.get('tamanho')),
+          crm: String(d.get('crm')).trim(),
+          objetivos: obj.join(', '),
+          mensagem: texto
+        })
+      }).catch(function(){});
+    }catch(_){}
     resumo.textContent = texto;
     document.getElementById('form-link').href = 'https://wa.me/5511976958720?text=' + encodeURIComponent(texto);
     form.hidden = true;
