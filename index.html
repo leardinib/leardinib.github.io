@@ -324,12 +324,14 @@ form .btn{border-color:var(--preto);justify-self:start}
     </div>
     <div class="preco">
       <div class="placa">
-        <span class="valor">R$ 1,98</span>
+        <span class="valor">R$ 2,47</span>
         <span class="por">por envio</span>
         <ul>
-          <li>De 100 até 2.000 envios por dia</li>
-          <li>O Agente entende a conversa com o seu contato</li>
-          <li>Registra as atualizações no CRM</li>
+          <li>Rapidez: Atualização dos seus contatos em dias, não em meses.</li>
+          <li>CRM atualizado por Agente de IA, sem trabalho para a equipe.</li>
+          <li>Acompanhamento humano nos casos que a IA não resolve.</li>
+          <li>Lista de oportunidades: quem baixou o preço, tem pressa ou tem outro imóvel para anunciar.</li>
+          <li>Cada campanha com relatório final.</li>
         </ul>
       </div>
       <div class="calc">
@@ -338,13 +340,13 @@ form .btn{border-color:var(--preto);justify-self:start}
           <input type="number" id="carteira-tamanho" min="0" step="1" value="2000" inputmode="numeric">
         </div>
         <dl class="saida" aria-live="polite">
-          <div><dt>Total do envio</dt><dd id="s-total">R$ 3.960,00</dd></div>
+          <div><dt>Total do envio</dt><dd id="s-total">R$ 4.940,00</dd></div>
           <div><dt>Registros no seu CRM</dt><dd id="s-registros">2.000</dd></div>
           <div><dt>Tempo para enviar para todos</dt><dd id="s-dias">2 dias</dd></div>
         </dl>
       </div>
     </div>
-    <p class="nota">Cálculo: envios × R$ 1,98. O volume diário depende do limite da conta de WhatsApp da imobiliária.</p>
+    <p class="nota">Cálculo: envios × R$ 2,47. O volume diário depende do limite da conta de WhatsApp da imobiliária.</p>
   </div>
 </section>
 
@@ -458,7 +460,7 @@ form .btn{border-color:var(--preto);justify-self:start}
 
 <script>
 (function(){
-  var PRECO = 1.98;
+  var PRECO = 2.47;
   var brl = new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
   var tam = document.getElementById('carteira-tamanho');
   function calcular(){
