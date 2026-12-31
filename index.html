@@ -1,848 +1,564 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta name="facebook-domain-verification" content="wq21nlfd567yc7g2bki3zug9xtoxv1" />
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light">
-<meta name="description" content="AtivaCarteira — operação de carteira para imobiliárias. Atualização de anúncios, recuperação de imóveis suspensos e campanhas comerciais. Sua base é sua.">
-<link rel="icon" type="image/png" href="data:image/png;base64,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">
-<title>AtivaCarteira — Operação de carteira para imobiliárias</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<title>AtivaCarteira</title>
+<meta name="claude:search" content="Site da AtivaCarteira para donos de imobiliárias. Apresenta as dores de uma carteira desatualizada, como funciona o contato com proprietários pelo WhatsApp, as campanhas, o preço por disparo com calculadora e um formulário de avaliação. Página de vendas em preto, cinza, branco e amarelo, sem fotos.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
+/* Layout: faixas pretas e claras alternadas; o amarelo aparece só como placa (bloco cheio com texto preto) e a ficha do CRM é a imagem do site. */
 :root{
-  --black:#111; --ink:#1a1a1a; --grey:#666; --muted:#8a8a8a;
-  --line:#e7e7e7; --bg:#fff; --soft:#f7f7f7; --yellow:#ffc400;
+  color-scheme: light;
+  --preto:#0c0c0b;
+  --grafite:#1d1d1b;
+  --cinza-900:#33332f;
+  --cinza-600:#6b6b65;
+  --cinza-300:#c9c8c2;
+  --cinza-100:#eeede9;
+  --branco:#ffffff;
+  --amarelo:#ffd21a;
+  --amarelo-escuro:#e6b800;
+  --ok:#1f7a3d;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --texto:"IBM Plex Sans","Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --raio:4px;
+  --largura:1120px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
-a{color:inherit}
-.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
-.narrow{max-width:720px}
-section{padding:88px 0}
-[id]{scroll-margin-top:76px}
-h1{font-size:clamp(30px,4.4vw,46px);line-height:1.12;letter-spacing:-.03em;font-weight:800;margin:0 0 18px;color:var(--black)}
-h2{font-size:clamp(24px,3vw,30px);line-height:1.2;letter-spacing:-.02em;font-weight:800;margin:0 0 12px;color:var(--black)}
-h3{font-size:16px;font-weight:700;margin:0 0 4px}
+body{background:var(--branco);color:var(--preto);font-family:var(--texto);font-size:17px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--preto)}
+h1,h2,h3{font-family:var(--display);font-stretch:112%;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,5.4vw,4rem);font-weight:800}
+h2{font-size:clamp(1.7rem,3.6vw,2.6rem);font-weight:800}
+h3{font-size:1.15rem;font-weight:700;line-height:1.2}
 p{margin:0}
-.lead{font-size:18px;color:var(--grey);max-width:34em}
-.eyebrow{font-size:13px;font-weight:700;color:var(--muted);margin-bottom:14px;display:flex;align-items:center;gap:10px}
-.eyebrow::before{content:"";width:22px;height:3px;background:var(--yellow);border-radius:2px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid transparent;transition:background .15s,border-color .15s;cursor:pointer}
-.btn-yellow{background:var(--yellow);color:#111}
-.btn-yellow:hover{background:#ffd02e}
-.btn-ghost{border-color:var(--line);color:var(--ink);background:#fff}
-.btn-ghost:hover{border-color:#111}
-.btn-black{background:#111;color:#fff}
-.btn-black:hover{background:#2a2a2a}
-.soft{background:var(--soft)}
-.note{margin-top:20px;color:var(--muted);font-size:14px}
-.fine-note{margin-top:22px;font-size:13px;color:var(--muted);max-width:62em}
-.close-line{margin-top:34px;font-weight:800;color:#111;font-size:19px;line-height:1.45;letter-spacing:-.01em}
-.center-cta{margin-top:36px;text-align:center}
-.demo-badge{display:inline-block;font-size:11px;font-weight:800;color:#8a6d00;background:#fff3c4;padding:3px 9px;border-radius:999px;margin-top:18px}
+a{color:inherit}
+.wrap{max-width:var(--largura);margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.faixa{padding-block:clamp(3rem,7vw,5.5rem)}
+.escura{background:var(--preto);color:var(--branco)}
+.clara{background:var(--cinza-100)}
+.rotulo{font-family:var(--mono);font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza-600)}
+.escura .rotulo{color:var(--amarelo)}
+.cabeca{display:grid;gap:.9rem;max-width:46rem;margin-bottom:2.4rem}
+.cabeca p:not(.rotulo){color:var(--cinza-900);font-size:1.08rem}
+.escura .cabeca p:not(.rotulo){color:var(--cinza-300)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-family:var(--display);font-stretch:108%;font-weight:800;font-size:1rem;text-decoration:none;border:2px solid var(--amarelo);background:var(--amarelo);color:var(--preto);padding:.85rem 1.3rem;border-radius:var(--raio);cursor:pointer}
+.btn:hover{background:var(--amarelo-escuro);border-color:var(--amarelo-escuro)}
+.btn.contorno{background:transparent;color:var(--branco);border-color:var(--cinza-600)}
+.btn.contorno:hover{border-color:var(--branco)}
+:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px}
+.clara :focus-visible,.branca :focus-visible{outline-color:var(--preto)}
 
-/* reveal (o estado oculto `pre` é aplicado via JS) */
-.reveal{transition:opacity .6s ease,transform .6s ease}
-.reveal.pre{opacity:0;transform:translateY(14px)}
-.reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.reveal{transition:none}.reveal.pre{opacity:1;transform:none}}
+/* topo */
+.topo{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--preto);color:var(--branco);border-bottom:1px solid var(--cinza-900)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.75rem}
+.marca{font-family:var(--display);font-stretch:120%;font-weight:900;font-size:1.05rem;letter-spacing:.04em;text-decoration:none;display:flex;align-items:center;gap:.55rem}
+.marca i{display:block;width:14px;height:14px;background:var(--amarelo)}
+.topo nav{display:flex;gap:1.4rem;font-size:.92rem}
+.topo nav a{text-decoration:none;color:var(--cinza-300)}
+.topo nav a:hover{color:var(--branco)}
+.topo .btn{padding:.55rem .9rem;font-size:.9rem}
+@media (max-width:860px){.topo nav{display:none}}
 
-/* header */
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.header-in{display:flex;align-items:center;gap:20px;min-height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:-.02em;font-size:16px;color:#111}
-.brand-symbol{height:42px;width:auto;display:block}.brand-name{display:inline-flex;gap:.5em;font-size:16.5px;letter-spacing:.13em;line-height:1;color:#111;white-space:nowrap}.brand-name .b-strong{font-weight:800}.brand-name .b-light{font-weight:500}
-.seg-logo{width:190px;max-width:70%;height:auto;display:block;margin-bottom:36px;border-radius:16px}
-.footer-brand{display:inline-flex;align-items:center;gap:10px}
-.footer-symbol{height:32px;width:auto;display:block}.footer-name{display:inline-flex;gap:.5em;font-size:14.5px;letter-spacing:.13em;line-height:1;color:#111;white-space:nowrap}.footer-name .b-strong{font-weight:800}.footer-name .b-light{font-weight:500}
-nav{margin-left:auto;display:flex;align-items:center;gap:4px}
-nav a{text-decoration:none;font-size:14px;font-weight:600;color:var(--grey);padding:10px 10px;min-height:44px;display:inline-flex;align-items:center}
-nav a:hover{color:#111}
-.header-cta{min-height:40px;padding:8px 16px;font-size:14px;margin-left:8px}
-.menu-btn{display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer;color:#111}
-@media(max-width:900px){
-  nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;padding:10px 20px 18px;background:#fff;border-bottom:1px solid var(--line)}
-  nav.open{display:flex}
-  nav a{padding:12px 4px;color:#111}
-  .menu-btn{display:inline-flex}
-  .header-cta{display:none}
-  section{padding:64px 0}
-}
+/* abertura */
+.abertura{padding-block:clamp(2.5rem,6vw,4.5rem) clamp(3rem,7vw,5rem)}
+.abertura .grade{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4rem);align-items:center}
+.abertura .texto{display:grid;gap:1.3rem;justify-items:start}
+.abertura h1 em{font-style:normal;background:var(--amarelo);color:var(--preto);padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.abertura .sub{font-size:1.15rem;color:var(--cinza-300);max-width:34rem}
+.acoes{display:flex;flex-wrap:wrap;gap:.8rem}
+.selos{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;list-style:none;margin:0;padding:0;font-family:var(--mono);font-size:.8rem;color:var(--cinza-300)}
+.selos li::before{content:"■ ";color:var(--amarelo)}
+@media (max-width:860px){.abertura .grade{grid-template-columns:minmax(0,1fr)}}
 
-/* hero */
-.hero{padding:80px 0 72px}
-@media(max-width:760px){.hero{padding:56px 0 48px}}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
-.hero .sub2{margin-top:14px;font-size:16.5px;color:var(--grey);max-width:34em}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px}
-.trust span{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--grey)}
-.trust svg{color:#111;flex:0 0 auto}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:36px}}
+/* ficha do CRM */
+.ficha{background:var(--branco);color:var(--preto);border-radius:var(--raio);overflow:hidden;min-width:0}
+.ficha header{display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--amarelo);padding:.7rem 1rem;font-family:var(--mono);font-size:.8rem;font-weight:600}
+.conversa{display:grid;gap:.5rem;padding:1rem;background:var(--cinza-100)}
+.balao{max-width:88%;padding:.6rem .8rem;border-radius:10px;font-size:.95rem;line-height:1.4;background:var(--branco)}
+.balao.dono{justify-self:end;background:var(--preto);color:var(--branco)}
+.balao small{display:block;font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--cinza-600);margin-bottom:.15rem}
+.balao.dono small{color:var(--amarelo)}
+.campos{width:100%;border-collapse:collapse;font-size:.92rem}
+.campos th,.campos td{padding:.6rem 1rem;text-align:left;border-top:1px solid var(--cinza-300);vertical-align:top}
+.campos thead th{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza-600);font-weight:600}
+.campos td:nth-child(2){color:var(--cinza-600)}
+.campos td:nth-child(3){font-weight:600}
+.ficha footer{padding:.6rem 1rem;font-family:var(--mono);font-size:.72rem;color:var(--cinza-600);border-top:1px solid var(--cinza-300)}
+.rolagem{overflow-x:auto}
 
-/* dashboard */
-.dash{border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:0 18px 44px rgba(0,0,0,.09);overflow:hidden}
-.dash-head{display:flex;align-items:center;gap:10px;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--soft)}
-.dash-dots{display:inline-flex;gap:6px}
-.dash-dots i{width:9px;height:9px;border-radius:50%;background:#d8d8d8;display:block}
-.dash-dots i:first-child{background:var(--yellow)}
-.dash-title{font-size:13.5px;font-weight:800;color:#111;letter-spacing:-.01em}
-.dash-badge{margin-left:auto;font-size:11px;font-weight:800;color:#8a6d00;background:#fff3c4;padding:3px 9px;border-radius:999px;white-space:nowrap}
-.dash-grid{display:grid;grid-template-columns:1fr 1fr}
-.dash-cell{padding:16px 20px;border-bottom:1px solid var(--line)}
-.dash-cell:nth-child(odd){border-right:1px solid var(--line)}
-.dash-cell:nth-last-child(-n+2){border-bottom:0}
-.dash-v{font-size:24px;font-weight:800;letter-spacing:-.02em;color:#111;line-height:1.15}
-.dash-t{font-size:13px;color:var(--muted);font-weight:600}
-.dash-bars{display:flex;align-items:flex-end;gap:6px;height:44px;padding:14px 20px 18px}
-.dash-bars i{flex:1;background:#e9e9e9;border-radius:3px 3px 0 0;display:block}
-.dash-bars i.y{background:var(--yellow)}
+/* dores */
+.dores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--cinza-300);border:1px solid var(--cinza-300)}
+.dor{background:var(--branco);padding:1.6rem;display:grid;gap:.6rem;align-content:start}
+.dor .custa{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--cinza-600)}
+.dor p{color:var(--cinza-900)}
+.pergunta{margin-top:2rem;background:var(--amarelo);padding:1.4rem 1.6rem;font-family:var(--display);font-stretch:112%;font-weight:800;font-size:clamp(1.3rem,2.8vw,1.9rem);line-height:1.15;border-radius:var(--raio)}
+@media (max-width:700px){.dores{grid-template-columns:minmax(0,1fr)}}
 
-/* listas simples */
-.rows{margin-top:40px;border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:28px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line);align-items:start}
-.row .n{font-size:13px;font-weight:800;color:var(--muted);padding-top:3px}
-.row p{color:var(--grey);font-size:16px;max-width:36em}
-@media(max-width:560px){.row{grid-template-columns:22px 1fr;gap:12px}}
-
-/* indicadores */
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
-.kpi{border:1px solid var(--line);border-radius:20px;padding:28px 24px;background:#fff}
-.kpi .v{font-size:46px;font-weight:800;letter-spacing:-.03em;color:#111;line-height:1}
-.kpi .v::after{content:"";display:block;width:34px;height:4px;background:var(--yellow);border-radius:2px;margin-top:14px}
-.kpi h3{margin-top:14px;font-size:16.5px}
-.kpi p{color:var(--grey);font-size:15px}
-@media(max-width:760px){.kpis{grid-template-columns:1fr;max-width:440px}}
-
-/* cards de problema */
-.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
-.pcard{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}
-.pcard .n{font-size:13px;font-weight:800;color:#c9a400;display:block;margin-bottom:12px}
-.pcard h3{font-size:16.5px}
-.pcard p{color:var(--grey);font-size:15.5px}
-@media(max-width:900px){.cards3{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.cards3{grid-template-columns:1fr}}
-
-/* diferenciação */
-.demo3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;align-items:stretch}
-.step{border:1px solid var(--line);border-radius:20px;padding:22px;background:#fff;display:flex;flex-direction:column}
-.step .step-n{font-size:12px;font-weight:800;color:#8a6d00;background:#fff3c4;align-self:flex-start;padding:3px 10px;border-radius:999px;margin-bottom:12px}
-.step h3{font-size:16.5px;margin-bottom:16px}
-.chat{display:grid;gap:10px;align-content:start}
-.msg{max-width:92%;border-radius:14px;padding:10px 13px;font-size:14px;line-height:1.5}
-.msg .who{display:block;font-size:11px;font-weight:800;color:#8a6d00;margin-bottom:3px}
-.msg.me{background:#fff3c4;justify-self:end;border-bottom-right-radius:4px}
-.msg.them{background:var(--soft);justify-self:start;border-bottom-left-radius:4px;border:1px solid var(--line)}
-.msg.them .who{color:var(--muted)}
-.opp{list-style:none;margin:0;padding:0;display:grid;gap:11px;align-content:start}
-.opp li{display:flex;gap:9px;font-size:14.5px;color:var(--ink);font-weight:600}
-.opp li svg{flex:0 0 auto;margin-top:3px;color:#111}
-.crm-rows{display:grid;align-content:start}
-.crm-row{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px}
-.crm-row:last-child{border-bottom:0}
-.crm-row .k{color:var(--muted);font-weight:600}
-.crm-row .v{font-weight:800;color:#111;text-align:right}
-@media(max-width:900px){.demo3{grid-template-columns:1fr;max-width:520px}}
+/* passos */
+.passos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.2rem;counter-reset:p}
+.passos li{counter-increment:p;display:grid;gap:.6rem;align-content:start;border-top:3px solid var(--amarelo);padding-top:1rem}
+.passos li::before{content:counter(p,decimal-leading-zero);font-family:var(--mono);font-weight:600;color:var(--amarelo);font-size:.9rem}
+.passos p{color:var(--cinza-300);font-size:.95rem}
+@media (max-width:980px){.passos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.passos{grid-template-columns:minmax(0,1fr)}}
 
 /* campanhas */
-.camp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
-.camp{border:1px solid var(--line);border-radius:18px;padding:24px 20px;background:#fff}
-.camp .ic{width:40px;height:40px;border-radius:12px;background:var(--soft);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:#111;margin-bottom:16px}
-.camp h3{font-size:15.5px}
-.camp p{color:var(--grey);font-size:14.5px}
-@media(max-width:1000px){.camp-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.camp-grid{grid-template-columns:1fr}}
+.campanhas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem 2rem}
+.campanha{display:grid;gap:.45rem;align-content:start;border-left:3px solid var(--preto);padding-left:1rem}
+.campanha p{color:var(--cinza-900);font-size:.97rem}
+.nota{margin-top:2rem;font-size:.88rem;color:var(--cinza-600);max-width:52rem}
+.escura .nota{color:var(--cinza-300)}
+@media (max-width:900px){.campanhas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.campanhas{grid-template-columns:minmax(0,1fr)}}
 
-/* calculadora (seção escura) */
-.dark{background:#111;color:#fff}
-.dark h2{color:#fff}
-.dark .lead{color:#b5b5b5}
-.dark .eyebrow{color:#9a9a9a}
-.dark .note{color:#9a9a9a}
-.calc{margin-top:40px;border:1px solid #2c2c2c;border-radius:24px;padding:32px;background:#161616}
-.calc label{display:block;font-size:14px;font-weight:700;color:#e8e8e8;margin-bottom:10px}
-.calc .calc-row{display:grid;grid-template-columns:1fr 180px;gap:18px;align-items:center}
-.calc input[type="range"]{width:100%;accent-color:var(--yellow);min-height:44px;cursor:pointer}
-.calc input[type="number"],.calc input[type="text"]{width:100%;background:#111;border:1px solid #3a3a3a;color:#fff;border-radius:12px;padding:12px 14px;font-size:17px;font-weight:800;font-family:inherit;min-height:48px}
-.calc input:focus{outline:2px solid var(--yellow);outline-offset:1px}
-.calc-avg{margin-top:22px;max-width:320px}
-.calc-results{display:grid;grid-template-columns:repeat(5,1fr);margin-top:30px;border-top:1px solid #2c2c2c;padding-top:26px}
-.calc-results .cr{padding-right:14px}
-.calc-results .cr .v{font-size:25px;font-weight:800;color:var(--yellow);letter-spacing:-.02em;line-height:1.15}
-.calc-results .cr .v.big{font-size:30px}
-.calc-results .cr .t{font-size:12.5px;color:#9a9a9a;font-weight:600;margin-top:4px}
-@media(max-width:900px){.calc-results{grid-template-columns:repeat(2,1fr);gap:20px 12px}.calc{padding:24px 20px}}
-@media(max-width:560px){.calc .calc-row{grid-template-columns:1fr}}
+/* preço */
+.preco{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(1.5rem,4vw,3rem);align-items:stretch}
+.placa{background:var(--amarelo);color:var(--preto);padding:2rem;border-radius:var(--raio);display:grid;gap:.8rem;align-content:center}
+.placa .valor{font-family:var(--display);font-stretch:118%;font-weight:900;font-size:clamp(3.4rem,9vw,5.6rem);line-height:.9;letter-spacing:-.03em}
+.placa .por{font-family:var(--display);font-weight:800;font-size:1.3rem}
+.placa ul{margin:.6rem 0 0;padding:0;list-style:none;display:grid;gap:.35rem;font-size:.98rem}
+.placa li::before{content:"■ ";font-size:.7em;vertical-align:.15em}
+.calc{background:var(--grafite);border-radius:var(--raio);padding:1.6rem;display:grid;gap:1.3rem;align-content:start}
+.calc fieldset{border:0;margin:0;padding:0;display:grid;gap:.6rem;min-width:0}
+.calc legend,.calc label.t{font-family:var(--mono);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--cinza-300);padding:0;margin-bottom:.2rem;display:block}
+.volumes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
+.volumes label{position:relative;display:block}
+.volumes input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.volumes span{display:block;text-align:center;padding:.7rem .3rem;border:2px solid var(--cinza-600);border-radius:var(--raio);font-family:var(--display);font-weight:800;font-size:1.1rem;font-variant-numeric:tabular-nums}
+.volumes input:checked+span{background:var(--amarelo);border-color:var(--amarelo);color:var(--preto)}
+.volumes input:focus-visible+span{outline:3px solid var(--amarelo);outline-offset:3px}
+.calc input[type=number]{width:100%;font:600 1.1rem var(--mono);padding:.7rem .8rem;border:2px solid var(--cinza-600);border-radius:var(--raio);background:var(--preto);color:var(--branco)}
+.saida{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;border-top:1px solid var(--cinza-600);padding-top:1.2rem}
+.saida div{display:grid;gap:.2rem;min-width:0}
+.saida dt{font-size:.82rem;color:var(--cinza-300)}
+.saida dd{margin:0;font-family:var(--display);font-stretch:108%;font-weight:800;font-size:clamp(1.2rem,2.6vw,1.7rem);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+dl{margin:0}
+@media (max-width:860px){.preco{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.saida{grid-template-columns:minmax(0,1fr)}}
 
-/* qualidade */
-.qa-panel{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-.qa-cell{border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff}
-.qa-cell .v{font-size:28px;font-weight:800;color:#111;letter-spacing:-.02em;line-height:1.1}
-.qa-cell .t{font-size:13.5px;color:var(--muted);font-weight:600;margin-top:4px}
-.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
-.ba-card{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}
-.ba-card.after{border-color:#111;box-shadow:0 12px 32px rgba(0,0,0,.07)}
-.ba-card .ba-tag{font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--grey);display:inline-block;margin-bottom:14px}
-.ba-card.after .ba-tag{background:#fff3c4;color:#8a6d00}
-.ba-card p{color:var(--grey);font-size:15.5px}
-.ba-card.after p{color:var(--ink)}
-@media(max-width:760px){.qa-panel{grid-template-columns:repeat(2,1fr)}.ba{grid-template-columns:1fr}}
-@media(max-width:480px){.qa-panel{grid-template-columns:1fr}}
-
-/* governança */
-.gov{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 28px;margin-top:40px}
-.gov span{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;font-weight:600;color:var(--ink);padding:12px 0;border-top:1px solid var(--line)}
-.gov svg{flex:0 0 auto;margin-top:4px;color:#111}
-@media(max-width:900px){.gov{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.gov{grid-template-columns:1fr}}
+/* referências */
+.refs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--cinza-300);border:1px solid var(--cinza-300)}
+.ref{background:var(--cinza-100);padding:1.6rem;display:grid;gap:.5rem;align-content:start}
+.ref b{font-family:var(--display);font-stretch:116%;font-weight:900;font-size:clamp(2.2rem,5vw,3.2rem);line-height:1}
+.ref p{color:var(--cinza-900);font-size:.95rem}
+@media (max-width:700px){.refs{grid-template-columns:minmax(0,1fr)}}
 
 /* segurança */
-.commit{display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px;margin-top:44px}
-.commit div{padding:20px 0;border-top:1px solid #2c2c2c}
-.commit h3{color:#fff}
-.commit p{color:#a8a8a8;font-size:16px}
-@media(max-width:900px){.commit{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){.commit{grid-template-columns:1fr}}
+.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.lista{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.lista li{display:grid;gap:.2rem;padding-left:1.4rem;position:relative}
+.lista li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;background:var(--amarelo)}
+.lista span{color:var(--cinza-300);font-size:.96rem}
+.fundador{border:1px solid var(--cinza-600);border-radius:var(--raio);padding:1.6rem;display:grid;gap:.9rem;align-content:start}
+.fundador p{color:var(--cinza-300)}
+.fundador .ass{font-family:var(--mono);font-size:.82rem;color:var(--amarelo)}
+@media (max-width:800px){.duas{grid-template-columns:minmax(0,1fr)}}
 
-/* institucional */
-.inst{display:grid;grid-template-columns:1.25fr .75fr;gap:52px;align-items:center}
-.inst .paras{color:var(--grey);font-size:16.5px;margin-top:18px;max-width:38em}
-.inst .sign{margin-top:26px;font-weight:800;color:#111;font-size:16px}
-.photo-ph{border:1.5px dashed #cfcfcf;border-radius:20px;background:var(--soft);aspect-ratio:4/4.6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:var(--muted);font-size:14px;font-weight:700;text-align:center;padding:20px}
-@media(max-width:820px){.inst{grid-template-columns:1fr;gap:32px}.photo-ph{max-width:340px}}
-
-/* piloto */
-.piloto{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;background:var(--soft);border-radius:24px;padding:44px}
-.piloto .destaque{font-size:21px;font-weight:800;color:#111;letter-spacing:-.01em;margin-top:18px}
-.piloto ul{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:28px;gap:8px;color:var(--grey);font-size:15px}
-.piloto li{display:flex;gap:10px}
-.piloto li::before{content:"—";color:#c9a400;font-weight:800}
-.price{font-size:36px;font-weight:800;letter-spacing:-.03em;color:#111;line-height:1.1}
-.price small{font-size:14px;font-weight:600;color:var(--muted);letter-spacing:0}
-.piloto-side p{color:var(--grey);font-size:14px;margin:8px 0 20px}
-.piloto-side .btn{width:100%}
-@media(max-width:760px){.piloto{grid-template-columns:1fr;padding:32px 24px;gap:28px}}
-@media(max-width:560px){.piloto ul{grid-template-columns:1fr}}
-
-/* planos */
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;align-items:stretch}
-.plan{border:1px solid var(--line);border-radius:20px;padding:28px 24px;display:flex;flex-direction:column;background:#fff}
-.plan.featured{border:2px solid var(--yellow);box-shadow:0 12px 32px rgba(0,0,0,.08)}
-.plan .tag{font-size:12px;font-weight:800;color:#8a6d00;background:#fff3c4;align-self:flex-start;padding:3px 10px;border-radius:999px;margin-bottom:14px}
-.plan .para{color:var(--muted);font-size:14px;margin-bottom:20px}
-.plan .price{font-size:30px}
-.plan ul{list-style:none;margin:22px 0 26px;padding:0;display:grid;gap:9px;color:var(--grey);font-size:14.5px;flex:1}
-.plan li{display:flex;gap:9px}
-.plan li svg{flex:0 0 auto;margin-top:4px;color:#111}
-.plan .btn{width:100%}
-@media(max-width:820px){.plans{grid-template-columns:1fr;max-width:440px}.plan.featured{order:-1}}
-
-/* faq */
-.faq{margin-top:36px;border-top:1px solid var(--line)}
-details{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;font-weight:700;font-size:16px;padding:20px 36px 20px 0;position:relative;min-height:44px;display:flex;align-items:center}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:4px;font-size:20px;font-weight:500;color:var(--muted)}
-details[open] summary::after{content:"–"}
-details p{color:var(--grey);font-size:15px;padding:0 0 20px;max-width:38em}
-details p b{color:#111}
-
-/* final / footer */
-.final-dark{background:#111;color:#fff;text-align:center}
-.final-dark h2{color:#fff;font-size:clamp(26px,3.4vw,36px)}
-.final-dark .lead{color:#b5b5b5;margin:0 auto}
-.final-dark .ctas{justify-content:center}
-.final-dark .btn-ghost{background:transparent;border-color:#3a3a3a;color:#fff}
-.final-dark .btn-ghost:hover{border-color:#fff}
-.final-tag{margin-top:40px;font-weight:800;color:var(--yellow);font-size:16px;letter-spacing:-.01em}
-footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
-.footer-in{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between;color:var(--muted);font-size:14px}
-.footer-in a{color:var(--grey);text-decoration:none;font-weight:600;padding:8px 0;min-height:44px;display:inline-flex;align-items:center}
-.footer-in a:hover{color:#111}
-.footer-privacy{margin-top:16px;font-size:13px;color:var(--muted)}
-.footer-cnpj{margin-top:6px;font-size:13px;color:var(--muted);letter-spacing:.01em}
+/* dúvidas */
+.duvidas{display:grid;gap:0;max-width:52rem;border-top:1px solid var(--cinza-300)}
+.duvidas details{border-bottom:1px solid var(--cinza-300)}
+.duvidas summary{cursor:pointer;list-style:none;padding:1rem 2rem 1rem 0;font-family:var(--display);font-weight:700;font-size:1.08rem;position:relative}
+.duvidas summary::-webkit-details-marker{display:none}
+.duvidas summary::after{content:"+";position:absolute;right:.2rem;top:.8rem;font-size:1.4rem;font-weight:500}
+.duvidas details[open] summary::after{content:"–"}
+.duvidas p{padding:0 0 1.1rem;color:var(--cinza-900);max-width:44rem}
 
 /* formulário */
-.fm-overlay{position:fixed;inset:0;z-index:90;background:rgba(10,10,10,.6);display:flex;align-items:flex-end;justify-content:center}
-.fm-overlay[hidden]{display:none}
-@media(min-width:640px){.fm-overlay{align-items:center;padding:24px}}
-.fm{background:#fff;color:var(--ink);width:100%;max-width:580px;max-height:92vh;overflow-y:auto;border-radius:22px 22px 0 0;padding:28px 24px calc(28px + env(safe-area-inset-bottom,0px));text-align:left}
-@media(min-width:640px){.fm{border-radius:22px;padding-bottom:28px}}
-.fm-head{display:flex;align-items:flex-start;gap:16px;margin-bottom:20px}
-.fm-head h3{font-size:20px;font-weight:800;letter-spacing:-.02em;color:#111;flex:1;margin:0}
-.fm-close{background:var(--soft);border:1px solid var(--line);border-radius:10px;width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:#111;flex:0 0 auto}
-.fm-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.fm-grid .full{grid-column:1/-1}
-@media(max-width:560px){.fm-grid{grid-template-columns:1fr}}
-.fm label.fl{display:block;font-size:13px;font-weight:700;color:#111;margin-bottom:6px}
-.fm input[type="text"],.fm input[type="tel"],.fm input[type="number"]{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:16px;font-family:inherit;color:var(--ink);background:#fff;min-height:48px}
-.fm input:focus{outline:2px solid var(--yellow);outline-offset:1px}
-.fm fieldset{border:0;margin:18px 0 0;padding:0}
-.fm legend{font-size:13px;font-weight:700;color:#111;margin-bottom:10px;padding:0}
-.fm .opts{display:grid;gap:8px}
-.fm .opt{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:14.5px;font-weight:600;cursor:pointer;min-height:44px}
-.fm .opt input{accent-color:#111;width:18px;height:18px;flex:0 0 auto}
-.fm .auth{display:flex;gap:10px;align-items:flex-start;margin-top:20px;font-size:14px;font-weight:600;cursor:pointer}
-.fm .auth input{accent-color:#111;width:19px;height:19px;flex:0 0 auto;margin-top:1px}
-.fm .privacy{margin-top:10px;font-size:12.5px;color:var(--muted)}
-.fm .fm-error{margin-top:14px;font-size:14px;font-weight:700;color:#b3261e}
-.fm .btn{width:100%;margin-top:20px;border:0;font-family:inherit}
+.contato{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(1.5rem,5vw,4rem);align-items:start}
+.contato .lado{display:grid;gap:1rem}
+.contato .lado p{color:var(--cinza-900)}
+.fone{font-family:var(--mono);font-weight:600;font-size:1.1rem;user-select:all}
+form{background:var(--branco);border:2px solid var(--preto);border-radius:var(--raio);padding:1.6rem;display:grid;gap:1.1rem}
+.linha{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.campo{display:grid;gap:.3rem;min-width:0}
+.campo label,.grupo legend{font-size:.88rem;font-weight:600}
+.campo input,.campo select{width:100%;font:400 1rem var(--texto);padding:.7rem .75rem;border:1.5px solid var(--cinza-300);border-radius:var(--raio);background:var(--branco);color:var(--preto)}
+.campo input:focus,.campo select:focus{border-color:var(--preto);outline:3px solid var(--amarelo);outline-offset:0}
+.grupo{border:0;margin:0;padding:0;display:grid;gap:.5rem;min-width:0}
+.opcoes{display:flex;flex-wrap:wrap;gap:.5rem}
+.opcoes label{position:relative;font-size:.92rem}
+.opcoes input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.opcoes span{display:block;padding:.45rem .8rem;border:1.5px solid var(--cinza-300);border-radius:99px}
+.opcoes input:checked+span{background:var(--preto);border-color:var(--preto);color:var(--branco)}
+.opcoes input:focus-visible+span{outline:3px solid var(--amarelo);outline-offset:2px}
+form .btn{border-color:var(--preto);justify-self:start}
+.erro{color:#a11212;font-size:.9rem;font-weight:600}
+.pronto{display:grid;gap:1rem;background:var(--branco);border:2px solid var(--preto);border-radius:var(--raio);padding:1.6rem}
+.pronto pre{margin:0;white-space:pre-wrap;font:400 .9rem/1.5 var(--mono);background:var(--cinza-100);padding:1rem;border-radius:var(--raio);overflow-wrap:anywhere}
+.pronto .acoes .btn{border-color:var(--preto)}
+.pronto .btn.fraco{background:var(--branco)}
+@media (max-width:860px){.contato{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.linha{grid-template-columns:minmax(0,1fr)}}
+
+.rodape{background:var(--preto);color:var(--cinza-300);font-size:.88rem}
+.rodape .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;padding-block:1.6rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap header-in">
-    <a class="brand" href="#topo"><img class="brand-symbol" src="data:image/webp;base64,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" alt="" aria-hidden="true"><span class="brand-name"><span class="b-strong">ATIVA</span><span class="b-light">CARTEIRA</span></span></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <nav id="menu" aria-label="Navegação">
+<div class="topo" id="topo">
+  <div class="wrap">
+    <a class="marca" href="#topo"><i></i>ATIVACARTEIRA</a>
+    <nav aria-label="Seções">
+      <a href="#dores">O problema</a>
       <a href="#como-funciona">Como funciona</a>
       <a href="#campanhas">Campanhas</a>
-      <a href="#potencial">Resultados</a>
-      <a href="#seguranca">Segurança</a>
-      <a href="#planos">Planos</a>
-      <a href="#faq">Dúvidas</a>
+      <a href="#preco">Preço</a>
+      <a href="#duvidas">Dúvidas</a>
     </nav>
-    <a class="btn btn-yellow header-cta" href="#formulario" data-form>Quero fazer um piloto</a>
+    <a class="btn" href="#formulario">Avaliar minha carteira</a>
   </div>
-</header>
+</div>
 
-<main id="topo">
-
-  <div class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow">Atualização de anúncios e CRM para imobiliárias</p>
-        <h1>Sua próxima venda pode estar esquecida dentro do seu CRM.</h1>
-        <p class="lead">Mantemos sua carteira imobiliária atualizada, recuperamos imóveis suspensos e executamos campanhas para aumentar a competitividade dos seus anúncios.</p>
-        <p class="sub2">Utilizamos inteligência artificial e atendimento humano para conversar com proprietários, acompanhar respostas e registrar as informações diretamente no seu CRM.</p>
-        <div class="ctas">
-          <a class="btn btn-yellow" href="#formulario" data-form>Quero avaliar minha carteira</a>
-          <a class="btn btn-ghost" href="#campanhas">Conhecer as campanhas</a>
-        </div>
-        <div class="trust">
-          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>WhatsApp oficial</span>
-          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3z"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>Integração com CRM</span>
-          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><path d="M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg>Atendimento humano</span>
-          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/></svg>Confidencialidade contratual</span>
-        </div>
+<section class="escura abertura">
+  <div class="wrap grade">
+    <div class="texto">
+      <p class="rotulo">Operação de carteira para imobiliárias</p>
+      <h1>Sua próxima venda pode estar <em>esquecida</em> dentro do seu CRM.</h1>
+      <p class="sub">Falamos com os proprietários pelo WhatsApp da sua imobiliária e atualizamos preço e disponibilidade no seu CRM. Sua equipe atende. A gente mantém a carteira em dia.</p>
+      <div class="acoes">
+        <a class="btn" href="#formulario">Quero avaliar minha carteira</a>
+        <a class="btn contorno" href="#preco">Ver o preço</a>
       </div>
-      <div class="dash reveal" aria-label="Painel demonstrativo da AtivaCarteira">
-        <div class="dash-head">
-          <span class="dash-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="dash-title">Resumo da operação</span>
-          <span class="dash-badge">Demonstração ilustrativa</span>
-        </div>
-        <div class="dash-grid">
-          <div class="dash-cell"><div class="dash-v">2.500</div><div class="dash-t">Imóveis monitorados</div></div>
-          <div class="dash-cell"><div class="dash-v">1.847</div><div class="dash-t">Disponibilidade confirmada</div></div>
-          <div class="dash-cell"><div class="dash-v">135</div><div class="dash-t">Imóveis reativados</div></div>
-          <div class="dash-cell"><div class="dash-v">89</div><div class="dash-t">Placas autorizadas</div></div>
-          <div class="dash-cell"><div class="dash-v">217</div><div class="dash-t">Preços atualizados</div></div>
-          <div class="dash-cell"><div class="dash-v">346</div><div class="dash-t">Descrições melhoradas</div></div>
-        </div>
-        <div class="dash-bars" aria-hidden="true"><i style="height:35%"></i><i style="height:55%"></i><i style="height:40%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:85%"></i><i class="y" style="height:62%"></i><i class="y" style="height:95%"></i></div>
-      </div>
+      <ul class="selos">
+        <li>WhatsApp oficial</li>
+        <li>Direto no seu CRM</li>
+        <li>Aprovação do gerente</li>
+        <li>Confidencialidade em contrato</li>
+      </ul>
     </div>
+
+    <article class="ficha" aria-label="Exemplo de ficha atualizada no CRM">
+      <header><span>FICHA DO IMÓVEL · REF. 204</span><span>EXEMPLO</span></header>
+      <div class="conversa">
+        <p class="balao"><small>Sua imobiliária</small>Oi, Ana! Seu apartamento no Jardim continua à venda por R$ 850 mil?</p>
+        <p class="balao dono"><small>Proprietária</small>Continua, sim. Pode baixar para R$ 810 mil.</p>
+      </div>
+      <div class="rolagem">
+        <table class="campos">
+          <thead><tr><th>Campo</th><th>Antes</th><th>Depois</th></tr></thead>
+          <tbody>
+            <tr><td>Disponibilidade</td><td>A confirmar</td><td>À venda</td></tr>
+            <tr><td>Preço</td><td>R$ 850.000</td><td>R$ 810.000 para aprovação</td></tr>
+            <tr><td>Histórico</td><td>Sem retorno recente</td><td>Ana confirmou pelo WhatsApp</td></tr>
+            <tr><td>Próxima ação</td><td>Consultar a proprietária</td><td>Aguardar aprovação do gerente</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <footer>Conversa ilustrativa. O gerente confere a mudança antes de publicar o novo preço.</footer>
+    </article>
   </div>
+</section>
 
-  <section id="como-funciona" class="soft" style="padding-top:56px">
-    <div class="wrap narrow reveal">
-      <h2>Como funciona</h2>
-      <div class="rows">
-        <div class="row"><span class="n">01</span><div><h3>Usamos o seu número de WhatsApp</h3><p>As conversas saem do número da sua imobiliária, com o nome dela. Nada de número estranho.</p></div></div>
-        <div class="row"><span class="n">02</span><div><h3>Você acompanha tudo ao vivo</h3><p>Todas as conversas no seu celular, em tempo real, pra você ver exatamente o que está sendo dito.</p></div></div>
-        <div class="row"><span class="n">03</span><div><h3>Plataforma homologada pela Meta</h3><p>Usamos a API oficial do WhatsApp, o que reduz o risco de bloqueio da sua linha.</p></div></div>
-        <div class="row"><span class="n">04</span><div><h3>Quem não responde, vira lista de ligação</h3><p>Depois das tentativas por mensagem, sua equipe recebe a lista de quem não respondeu, para ligar.</p></div></div>
-        <div class="row"><span class="n">05</span><div><h3>Ciclo contínuo</h3><p>A cada 90 dias, confirmamos tudo de novo. Carteira real e ativa sempre.</p></div></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="potencial">
-    <div class="wrap reveal">
-      <p class="eyebrow">Potencial da carteira</p>
-      <h2>Sua carteira tem mais oportunidades do que você imagina.</h2>
-      <p class="lead">Nossa metodologia nasce da experiência prática na gestão comercial imobiliária e utiliza tecnologia para ampliar a capacidade de execução.</p>
-      <div class="kpis">
-        <div class="kpi"><div class="v">18%</div><h3>Autorizações de placas</h3><p>Taxa histórica observada em campanhas de solicitação de autorização para instalação de placas.</p></div>
-        <div class="kpi"><div class="v">15%</div><h3>Reativação de imóveis suspensos</h3><p>Taxa histórica observada em campanhas de recuperação de imóveis anteriormente suspensos.</p></div>
-        <div class="kpi"><div class="v">60 dias</div><h3>Ciclo de acompanhamento</h3><p>Periodicidade máxima prevista para novas tentativas de contato com proprietários elegíveis.</p></div>
-      </div>
-      <p class="fine-note">Os percentuais apresentados são referências da experiência profissional anterior do fundador. Os resultados variam conforme o perfil, a qualidade e as condições de cada carteira.</p>
-    </div>
-  </section>
-
-  <section id="problema" class="soft">
-    <div class="wrap reveal">
-      <p class="eyebrow">O problema real</p>
-      <h2>Anúncio desatualizado custa dinheiro.</h2>
-      <p class="lead">Sua imobiliária investe todos os meses para atrair compradores. Mas quantos dos seus imóveis estão realmente preparados para vender?</p>
-      <div class="cards3">
-        <div class="pcard"><span class="n">01</span><h3>Leads desperdiçados</h3><p>Compradores interessados em imóveis que já foram vendidos ou retirados do mercado.</p></div>
-        <div class="pcard"><span class="n">02</span><h3>Investimento desperdiçado</h3><p>Anúncios desatualizados ocupando espaço nos portais imobiliários.</p></div>
-        <div class="pcard"><span class="n">03</span><h3>Preços pouco competitivos</h3><p>Imóveis que permanecem anunciados durante meses sem uma revisão das condições comerciais.</p></div>
-        <div class="pcard"><span class="n">04</span><h3>Oportunidades esquecidas</h3><p>Imóveis suspensos que poderiam voltar à carteira e gerar novas negociações.</p></div>
-        <div class="pcard"><span class="n">05</span><h3>Anúncios pouco atrativos</h3><p>Fotografias insuficientes, descrições genéricas e informações incompletas.</p></div>
-        <div class="pcard"><span class="n">06</span><h3>Equipe sobrecarregada</h3><p>Corretores e funcionários dedicando horas a contatos repetitivos e atualizações cadastrais.</p></div>
-      </div>
-      <p class="close-line">Enquanto sua equipe atualiza cadastros, quem está vendendo?</p>
-    </div>
-  </section>
-
-  <section id="diferencial">
-    <div class="wrap reveal">
-      <p class="eyebrow">Diferencial</p>
-      <h2>Software pergunta. A gente resolve.</h2>
-      <p class="lead">Assumimos a operação de acompanhamento dos seus proprietários, desde o primeiro contato até o registro das informações no CRM.</p>
-      <div class="demo3">
-        <div class="step">
-          <span class="step-n">Etapa 1</span>
-          <h3>Conversamos com o proprietário</h3>
-          <div class="chat">
-            <div class="msg me"><span class="who">AtivaCarteira</span>Olá, Roberto! Tudo bem? Estamos atualizando as informações do seu apartamento no bairro Campestre. Ele continua disponível para venda?</div>
-            <div class="msg them"><span class="who">Proprietário</span>Sim, continua. Inclusive baixei o valor para R$ 780 mil. Preciso vender porque estou me mudando.</div>
-            <div class="msg me"><span class="who">AtivaCarteira</span>Obrigado, Roberto! Podemos atualizar o anúncio para R$ 780 mil e solicitar que o corretor responsável entre em contato?</div>
-            <div class="msg them"><span class="who">Proprietário</span>Pode sim.</div>
-          </div>
-        </div>
-        <div class="step">
-          <span class="step-n">Etapa 2</span>
-          <h3>Identificamos a oportunidade</h3>
-          <ul class="opp">
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Disponibilidade confirmada</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Redução de preço identificada</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Motivação de venda identificada</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Autorização de alteração recebida</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Oportunidade comercial prioritária</li>
-          </ul>
-        </div>
-        <div class="step">
-          <span class="step-n">Etapa 3</span>
-          <h3>Atualizamos o CRM</h3>
-          <div class="crm-rows">
-            <div class="crm-row"><span class="k">Código</span><span class="v">AP-4582</span></div>
-            <div class="crm-row"><span class="k">Valor anterior</span><span class="v">R$ 850.000</span></div>
-            <div class="crm-row"><span class="k">Novo valor</span><span class="v">R$ 780.000</span></div>
-            <div class="crm-row"><span class="k">Redução</span><span class="v">8,24%</span></div>
-            <div class="crm-row"><span class="k">Status</span><span class="v">Disponível</span></div>
-            <div class="crm-row"><span class="k">Motivação</span><span class="v">Mudança de cidade</span></div>
-            <div class="crm-row"><span class="k">Prioridade</span><span class="v">Alta</span></div>
-            <div class="crm-row"><span class="k">Próxima ação</span><span class="v">Contato do corretor</span></div>
-          </div>
-        </div>
-      </div>
-      <span class="demo-badge">Demonstração ilustrativa</span>
-      <p class="close-line">Seu corretor recebe a oportunidade identificada, com o contexto necessário para iniciar a negociação.</p>
-    </div>
-  </section>
-
-  <section id="campanhas" class="soft">
-    <div class="wrap reveal">
-      <p class="eyebrow">Campanhas</p>
-      <h2>Muito além da atualização cadastral.</h2>
-      <p class="lead">Executamos campanhas específicas para recuperar imóveis, melhorar anúncios e identificar novas oportunidades comerciais dentro da sua própria carteira.</p>
-      <div class="camp-grid">
-        <div class="camp"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></span><h3>Atualização de disponibilidade</h3><p>Confirmamos com os proprietários se os imóveis continuam disponíveis e atualizamos as informações no CRM.</p></div>
-        <div class="camp"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.64-6.36"/><path d="M3 3v6h6"/></svg></span><h3>Reativação de imóveis suspensos</h3><p>Recuperamos imóveis arquivados que podem voltar a ser comercializados pela sua imobiliária.</p></div>
-        <div class="camp"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><path d="M12 12.6a2.6 2.6 0 1 0 0-5.2 2.6 2.6 0 0 0 0 5.2z"/></svg></span><h3>Autorização de placas</h3><p>Solicitamos autorização aos proprietários e organizamos as demandas para instalação das placas de venda.</p></div>
-        <div class="camp"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 11 3H4v7l9.59 9.59a2 2 0 0 0 2.82 0l4.18-4.18a2 2 0 0 0 0-2.82z"/><path d="M7.5 7.5h.01"/></svg></span><h3>Revisão de preços</h3><p>Identificamos imóveis com baixa procura e conduzimos conversas com proprietários sobre possíveis ajustes de preço.</p></div>
-        <div class="camp"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><path d="M12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg></span><h3>Qualidade das fotografias</h3><p>Analisamos os anúncios, identificamos imóveis com poucas fotografias e solicitamos novas imagens ou agendamentos.</p></div>
-        <div class="camp"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span><h3>Descrições inteligentes</h3><p>Utilizamos inteligência artificial para tornar os textos mais completos, atrativos e profissionais, preservando os dados reais do imóvel e submetendo as alterações à aprovação.</p></div>
-        <div class="camp"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span><h3>Condições de negociação</h3><p>Identificamos proprietários que aceitam propostas, permutas ou outras condições comerciais.</p></div>
-        <div class="camp"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><h3>Acompanhamento humano</h3><p>Realizamos o acompanhamento de situações que exigem atenção humana e ligações complementares conforme o plano contratado.</p></div>
-      </div>
-      <div class="center-cta"><a class="btn btn-yellow" href="#formulario" data-form>Conhecer a melhor estratégia para minha carteira</a></div>
-    </div>
-  </section>
-
-  <section id="recuperacao" class="dark">
-    <div class="wrap reveal">
-      <p class="eyebrow">Recuperação de suspensos</p>
-      <h2>Quantos imóveis sua imobiliária poderia voltar a anunciar hoje?</h2>
-      <p class="lead">Dentro do seu CRM podem existir centenas de imóveis suspensos cujos proprietários voltaram a ter interesse em vender.</p>
-      <p class="lead" style="margin-top:12px">Nossa operação identifica essas oportunidades, conversa com os proprietários elegíveis, confirma as condições de venda e organiza a reativação dos imóveis autorizados.</p>
-      <div class="calc">
-        <label for="rcRange">Quantos imóveis suspensos existem no seu CRM?</label>
-        <div class="calc-row">
-          <input id="rcRange" type="range" min="100" max="50000" step="100" value="5000" aria-label="Quantidade de imóveis suspensos (controle deslizante)">
-          <input id="rcNum" type="number" min="100" max="50000" step="100" value="5000" aria-label="Quantidade de imóveis suspensos">
-        </div>
-        <div class="calc-avg">
-          <label for="rcAvg">Valor médio do imóvel</label>
-          <input id="rcAvg" type="text" inputmode="numeric" value="600.000" aria-label="Valor médio do imóvel em reais">
-        </div>
-        <div class="calc-results" aria-live="polite">
-          <div class="cr"><div class="v" id="outSusp">5.000</div><div class="t">Imóveis suspensos</div></div>
-          <div class="cr"><div class="v">15%</div><div class="t">Taxa de referência</div></div>
-          <div class="cr"><div class="v" id="outRec">750</div><div class="t">Imóveis potencialmente recuperados</div></div>
-          <div class="cr"><div class="v" id="outAvg">R$ 600.000</div><div class="t">Valor médio do imóvel</div></div>
-          <div class="cr"><div class="v big" id="outVgv">R$ 450 milhões</div><div class="t">VGV potencialmente recuperado</div></div>
-        </div>
-      </div>
-      <div class="center-cta"><a class="btn btn-yellow" href="#formulario" data-form>Quero recuperar meus imóveis suspensos</a></div>
-      <p class="note">Simulação baseada em referência histórica de campanhas anteriores. O VGV representa o valor potencial dos imóveis recuperados para divulgação. A simulação não constitui garantia de reativação, venda ou faturamento.</p>
-    </div>
-  </section>
-
-  <section id="qualidade">
-    <div class="wrap reveal">
-      <p class="eyebrow">Qualidade dos anúncios</p>
-      <h2>Seu imóvel está realmente preparado para vender?</h2>
-      <p class="lead">Analisamos a qualidade das informações cadastradas e identificamos oportunidades de melhoria na apresentação dos seus imóveis.</p>
-      <span class="demo-badge">Painel demonstrativo</span>
-      <div class="qa-panel">
-        <div class="qa-cell"><div class="v">2.500</div><div class="t">Anúncios analisados</div></div>
-        <div class="qa-cell"><div class="v">625</div><div class="t">Imóveis com poucas fotografias</div></div>
-        <div class="qa-cell"><div class="v">412</div><div class="t">Descrições incompletas</div></div>
-        <div class="qa-cell"><div class="v">287</div><div class="t">Preços que precisam de revisão</div></div>
-        <div class="qa-cell"><div class="v">356</div><div class="t">Imóveis sem confirmação recente</div></div>
-        <div class="qa-cell"><div class="v">1.450</div><div class="t">Imóveis sem autorização de placa registrada</div></div>
-      </div>
-      <div class="ba">
-        <div class="ba-card"><span class="ba-tag">Antes</span><p>Apartamento com 3 dormitórios, 1 suíte, sala, cozinha, 2 vagas. Próximo ao comércio. Agende sua visita.</p></div>
-        <div class="ba-card after"><span class="ba-tag">Depois</span><p>Apartamento com três dormitórios, sendo uma suíte, e duas vagas de garagem. Uma opção para quem procura praticidade no dia a dia, com sala, cozinha e localização próxima ao comércio da região. Entre em contato para conhecer o imóvel e agendar uma visita.</p></div>
-      </div>
-      <p class="note">Todas as alterações utilizam informações existentes e verificadas, respeitando as aprovações da imobiliária.</p>
-    </div>
-  </section>
-
-  <section id="governanca" class="soft">
-    <div class="wrap reveal">
-      <p class="eyebrow">Governança do WhatsApp</p>
-      <h2>Relacionamento com proprietários exige cuidado.</h2>
-      <p class="lead">Organizamos a comunicação da sua imobiliária para reduzir contatos repetitivos, melhorar a experiência dos proprietários e diminuir riscos operacionais no WhatsApp.</p>
-      <div class="gov">
-        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Plataforma oficial do WhatsApp</span>
-        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Modelos de mensagens aprovados pela Meta</span>
-        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Controle de frequência de contatos</span>
-        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Registro das permissões de comunicação</span>
-        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Respeito aos pedidos de descadastramento</span>
-        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Histórico centralizado das conversas</span>
-        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Acompanhamento de respostas tardias</span>
-        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Identificação de proprietários com múltiplos imóveis</span>
-        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Monitoramento da qualidade das mensagens</span>
-      </div>
-      <p class="fine-note">A utilização das soluções oficiais e das boas práticas de comunicação contribui para a redução dos riscos de restrições, mas não garante a ausência de bloqueios.</p>
-    </div>
-  </section>
-
-  <section id="seguranca" class="dark">
-    <div class="wrap reveal">
-      <img class="seg-logo" src="data:image/webp;base64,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" alt="AtivaCarteira">
-      <p class="eyebrow">Confiança é coisa séria</p>
-      <h2>Sua base é sua. Ponto.</h2>
-      <p class="lead">Sabemos que a carteira de proprietários é um dos ativos mais importantes de uma imobiliária. Por isso, a confidencialidade faz parte da nossa operação.</p>
-      <div class="commit">
-        <div><h3>Confidencialidade contratual</h3><p>Compromissos de proteção das informações formalizados em contrato.</p></div>
-        <div><h3>Sem comercialização de dados</h3><p>Sua carteira não é vendida, compartilhada comercialmente ou utilizada para captação de terceiros.</p></div>
-        <div><h3>Separação das carteiras</h3><p>Cada cliente possui sua operação individualizada.</p></div>
-        <div><h3>Acesso controlado</h3><p>Permissões de acesso conforme a necessidade de cada atividade.</p></div>
-        <div><h3>Histórico das operações</h3><p>Registro das alterações realizadas durante a execução dos serviços.</p></div>
-        <div><h3>Encerramento transparente</h3><p>Procedimentos definidos para devolução e exclusão das informações conforme o contrato.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="institucional">
-    <div class="wrap inst reveal">
-      <div>
-        <p class="eyebrow">Quem faz</p>
-        <h2>Tecnologia desenvolvida por quem conhece a rotina imobiliária.</h2>
-        <p class="paras">A AtivaCarteira nasceu da experiência de mais de 25 anos na área comercial, incluindo seis anos na gestão de equipes de vendas imobiliárias.<br><br>Conhecemos os desafios de manter milhares de imóveis atualizados, acompanhar proprietários, administrar anúncios e garantir que os corretores tenham informações confiáveis para negociar.<br><br>Unimos essa experiência à inteligência artificial, à automação de processos e ao atendimento humano para cuidar de uma das atividades mais importantes da operação imobiliária.</p>
-        <p class="sign">Breno Leardini — Fundador da AtivaCarteira</p>
-      </div>
-      <div class="photo-ph" aria-label="Espaço reservado para a foto do fundador">
-        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
-        Foto do fundador
-      </div>
-    </div>
-  </section>
-
-  <section id="piloto" style="padding-top:24px">
-    <div class="wrap reveal">
-      <div class="piloto">
-        <div>
-          <p class="eyebrow">Piloto de 30 dias</p>
-          <h2>Prove na sua carteira antes de contratar.</h2>
-          <p class="lead">Conheça o resultado da nossa operação utilizando os imóveis da sua própria imobiliária.</p>
-          <p class="destaque">200 imóveis · 30 dias · R$ 1.490</p>
-          <ul>
-            <li>Diagnóstico inicial da carteira</li>
-            <li>Seleção dos 200 imóveis prioritários</li>
-            <li>Contato com proprietários elegíveis</li>
-            <li>Acompanhamento de respostas</li>
-            <li>Atualização das informações no CRM</li>
-            <li>Identificação de oportunidades comerciais</li>
-            <li>Auditoria dos anúncios</li>
-            <li>Relatório final de resultados</li>
-            <li>Reunião de apresentação dos resultados</li>
-          </ul>
-        </div>
-        <div class="piloto-side">
-          <div class="price">R$ 1.490</div>
-          <p>Valor único. Fechando plano em até 15 dias, metade é abatida na primeira mensalidade.</p>
-          <a class="btn btn-yellow" href="#formulario" data-form>Quero começar meu piloto</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="planos" class="soft" style="padding-top:64px">
-    <div class="wrap reveal">
-      <p class="eyebrow">Planos mensais</p>
-      <h2>Uma operação contínua para sua carteira imobiliária.</h2>
-      <p class="lead">Escolha o nível de acompanhamento adequado ao tamanho e às necessidades da sua imobiliária.</p>
-      <div class="plans">
-        <article class="plan">
-          <h3>Essencial</h3>
-          <p class="para">Para imobiliárias que precisam manter a carteira organizada e atualizada.</p>
-          <div class="price">R$ 1.990<small>/mês</small></div>
-          <ul>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Até 600 imóveis ativos</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>200 trabalhados por mês</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>10 placas e 30 ligações por mês</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Seu CRM atualizado</li>
-          </ul>
-          <a class="btn btn-ghost" href="#formulario" data-form>Começar pelo piloto</a>
-        </article>
-
-        <article class="plan featured">
-          <span class="tag">Recomendado</span>
-          <h3>Profissional</h3>
-          <p class="para">Para imobiliárias que desejam combinar atualização, campanhas de ativação e melhoria dos anúncios.</p>
-          <div class="price">R$ 3.490<small>/mês</small></div>
-          <ul>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Até 1.200 imóveis ativos</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>400 trabalhados por mês</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>25 placas e 60 ligações por mês</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Relatório semanal e reunião mensal</li>
-          </ul>
-          <a class="btn btn-yellow" href="#formulario" data-form>Começar pelo piloto</a>
-        </article>
-
-        <article class="plan">
-          <h3>Performance</h3>
-          <p class="para">Para imobiliárias com grandes carteiras e necessidade de uma operação especializada de acompanhamento comercial.</p>
-          <div class="price">R$ 5.990<small>/mês</small></div>
-          <ul>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Até 2.400 imóveis ativos</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>800 trabalhados por mês</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>50 placas e 120 ligações por mês</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Relatório semanal e reunião mensal</li>
-          </ul>
-          <a class="btn btn-ghost" href="#formulario" data-form>Começar pelo piloto</a>
-        </article>
-      </div>
-      <p class="note">Captação cadastrada é o imóvel novo com o cadastro completo no seu CRM. Passou da quota, o excedente é por unidade: placa R$ 79 · captação cadastrada R$ 249 · ligação R$ 15.</p>
-      <p class="note" style="margin-top:6px">O custo das mensagens da Meta é cobrado pela Meta, no cartão da própria imobiliária, separado da mensalidade.</p>
-    </div>
-  </section>
-
-  <section id="faq" style="padding-top:64px">
-    <div class="wrap narrow reveal">
-      <p class="eyebrow">Dúvidas</p>
-      <h2>Perguntas diretas</h2>
-      <div class="faq">
-        <details open>
-          <summary>Vocês vendem minha base?</summary>
-          <p><b>Não. Nunca.</b> Usamos só para o serviço contratado, com confidencialidade em contrato e acesso limitado.</p>
-        </details>
-        <details><summary>Preciso trocar de CRM?</summary><p>Não. Trabalhamos dentro do seu sistema — baixa, preço e histórico ficam lá. Atendemos o Imoview e os principais CRMs do mercado; o seu é confirmado na implantação.</p></details>
-        <details><summary>Vocês garantem venda?</summary><p>Não. Garantimos o processo: carteira confirmada, placa pedida, ligação feita e tudo no relatório.</p></details>
-        <details><summary>Como começa?</summary><p>Pelo piloto: 200 imóveis mais antigos em 30 dias, por R$ 1.490, com relatório antes e depois.</p></details>
-        <details><summary>Como vocês tratam os dados dos proprietários?</summary><p>Seguimos a LGPD: os dados são da sua imobiliária e usados só para o serviço contratado, com confidencialidade em contrato. Quem pedir para não ser mais contatado sai das campanhas na hora — é só responder na conversa — e o pedido fica registrado.</p></details>
-        <details><summary>Vocês também são uma imobiliária?</summary><p>Não. Prestamos o serviço de operação de carteira para imobiliárias; não vendemos imóveis nem captamos para nós.</p></details>
-        <details><summary>Quais sistemas imobiliários são compatíveis?</summary><p>Trabalhamos com o Imoview e os principais CRMs do mercado. A compatibilidade do seu sistema é confirmada na implantação.</p></details>
-        <details><summary>Vocês utilizam o número de WhatsApp da minha imobiliária?</summary><p>Sim. As conversas saem do número e com o nome da sua imobiliária.</p></details>
-        <details><summary>Existe risco de bloqueio do WhatsApp?</summary><p>Usamos a API oficial e boas práticas, o que reduz o risco, mas nenhuma operação pode garantir ausência total de restrições.</p></details>
-        <details><summary>O custo das mensagens está incluído?</summary><p>Não. As mensagens da Meta são cobradas pela Meta, no cartão da própria imobiliária, separadas da mensalidade.</p></details>
-        <details><summary>O que acontece quando o proprietário não responde?</summary><p>Fazemos novas tentativas em horários diferentes. Persistindo o silêncio, ele entra na lista de ligação para a equipe da imobiliária.</p></details>
-        <details><summary>Quantas tentativas de contato são realizadas?</summary><p>Até 5 tentativas em horários diferentes, antes de ir para a lista de ligação.</p></details>
-        <details><summary>As ligações são realizadas por pessoas?</summary><p>Sim. As ligações são feitas por pessoas, a partir da lista de proprietários que não responderam às mensagens.</p></details>
-        <details><summary>Como funciona a atualização das informações no CRM?</summary><p>A cada resposta confirmada, registramos situação, preço e histórico direto no seu CRM, com usuário operador identificado.</p></details>
-        <details><summary>Vocês alteram preços sem autorização?</summary><p>Nunca. Preço só muda com a confirmação do proprietário, registrada na conversa.</p></details>
-        <details><summary>Como funciona a recuperação de imóveis suspensos?</summary><p>Identificamos os suspensos elegíveis, conversamos com os proprietários e reativamos no CRM os que autorizarem.</p></details>
-        <details><summary>Como funciona a campanha de autorização de placas?</summary><p>Pedimos a autorização ao proprietário na conversa. Com o ok registrado, a instalação é organizada com a imobiliária.</p></details>
-        <details><summary>É possível acompanhar os resultados?</summary><p>Sim. Você acompanha as conversas ao vivo e recebe relatórios com os números de cada ciclo.</p></details>
-        <details><summary>Existe fidelidade contratual?</summary><p>O piloto é sem compromisso. Nos planos, as condições estão no contrato, apresentado antes da assinatura.</p></details>
-        <details><summary>O que acontece com meus dados após o cancelamento?</summary><p>O histórico fica no seu CRM e as cópias operacionais são devolvidas ou excluídas, conforme o contrato.</p></details>
-        <details><summary>Como funciona o piloto de 30 dias?</summary><p>São os 200 imóveis mais antigos da sua carteira, trabalhados por 30 dias, por R$ 1.490 (pagamento único), com relatório antes e depois e reunião de apresentação dos resultados.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section class="final-dark">
-    <div class="wrap narrow reveal">
-      <h2>Quantas oportunidades estão esperando dentro do seu CRM?</h2>
-      <p class="lead">Comece pelos 200 imóveis mais antigos da sua carteira. Em 30 dias, você poderá avaliar os resultados da nossa operação utilizando seus próprios dados.</p>
-      <div class="ctas">
-        <a class="btn btn-yellow" href="#formulario" data-form>Quero começar meu piloto</a>
-        <a class="btn btn-ghost" href="#formulario" data-form>Conversar com um especialista</a>
-      </div>
-      <p class="final-tag">AtivaCarteira. Mais imóveis ativos. Mais oportunidades de venda.</p>
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <div class="wrap footer-in">
-    <span class="footer-brand"><img class="footer-symbol" src="data:image/webp;base64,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" alt="" aria-hidden="true"><span class="footer-name"><span class="b-strong">ATIVA</span><span class="b-light">CARTEIRA</span></span> · Sua base é sua.</span>
-    <span>
-      <a href="#seguranca">Segurança</a> &nbsp;·&nbsp;
-      <a href="#planos">Planos</a> &nbsp;·&nbsp;
-      <a href="mailto:contato@ativacarteira.com.br">contato@ativacarteira.com.br</a>
-    </span>
-  </div>
+<section class="faixa branca" id="dores">
   <div class="wrap">
-    <p class="footer-privacy">Privacidade: dados tratados conforme a LGPD, só para o serviço contratado.</p>
-    <p class="footer-cnpj">CNPJ 60.940.192/0001-48</p>
+    <div class="cabeca">
+      <p class="rotulo">O problema</p>
+      <h2>Anúncio desatualizado custa dinheiro todo mês.</h2>
+      <p>Sua imobiliária paga portal, tráfego e equipe para atrair compradores. Quantos dos seus imóveis estão prontos para vender hoje?</p>
+    </div>
+    <div class="dores">
+      <div class="dor">
+        <span class="custa">Custa leads</span>
+        <h3>Carteira desatualizada</h3>
+        <p>O comprador chama por um imóvel que já foi vendido, saiu do mercado ou mudou de preço. O lead esfria e o anúncio continua ocupando espaço no portal.</p>
+      </div>
+      <div class="dor">
+        <span class="custa">Custa vendas</span>
+        <h3>Corretor perde tempo</h3>
+        <p>Horas de contato repetitivo com proprietário e de correção de cadastro. É tempo que sai do atendimento e da negociação.</p>
+      </div>
+      <div class="dor">
+        <span class="custa">Custa carteira</span>
+        <h3>Imóveis parados</h3>
+        <p>Cadastros pendentes que nunca viraram anúncio e imóveis suspensos cujo dono voltou a querer vender. Ninguém perguntou de novo.</p>
+      </div>
+      <div class="dor">
+        <span class="custa">Custa folha</span>
+        <h3>Custo de estagiário</h3>
+        <p>Contratar alguém só para atualizar a base significa salário, treinamento e supervisão. Quando a pessoa sai, a carteira volta a envelhecer.</p>
+      </div>
+    </div>
+    <p class="pergunta">Enquanto sua equipe atualiza cadastros, quem está vendendo?</p>
+  </div>
+</section>
+
+<section class="faixa escura" id="como-funciona">
+  <div class="wrap">
+    <div class="cabeca">
+      <p class="rotulo">Como funciona</p>
+      <h2>Do primeiro contato até o registro no CRM.</h2>
+      <p>Assumimos a operação de acompanhamento dos proprietários. A gestão continua com você.</p>
+    </div>
+    <ol class="passos">
+      <li><h3>Você escolhe a lista</h3><p>Sua imobiliária define os imóveis e a finalidade do contato: atualização, pendentes, suspensos, placa.</p></li>
+      <li><h3>Usamos o seu WhatsApp</h3><p>As conversas saem do número e com o nome da sua imobiliária, pela API oficial do WhatsApp.</p></li>
+      <li><h3>Segunda tentativa</h3><p>Em até 24 horas voltamos a falar com quem não respondeu. Resposta tardia também entra no histórico.</p></li>
+      <li><h3>O gerente aprova</h3><p>Cada mudança de preço ou disponibilidade passa pela pessoa que você indicar antes de ser publicada.</p></li>
+      <li><h3>CRM em dia</h3><p>A ficha mostra o que cada proprietário respondeu. Quem não respondeu segue pendente, em lista para sua equipe.</p></li>
+    </ol>
+    <p class="nota">A carteira pode ser revisada de novo a cada 60 dias. Sua imobiliária decide quando retomar o contato.</p>
+  </div>
+</section>
+
+<section class="faixa branca" id="campanhas">
+  <div class="wrap">
+    <div class="cabeca">
+      <p class="rotulo">Campanhas</p>
+      <h2>Uma operação, várias finalidades.</h2>
+      <p>O disparo tem o mesmo preço para qualquer campanha. Você escolhe o que a carteira precisa agora.</p>
+    </div>
+    <div class="campanhas">
+      <div class="campanha"><h3>Atualização de disponibilidade</h3><p>Confirmamos se o imóvel continua disponível e registramos a resposta no CRM.</p></div>
+      <div class="campanha"><h3>Revisão de preço</h3><p>Perguntamos pelo valor atual e levamos o pedido de alteração para aprovação.</p></div>
+      <div class="campanha"><h3>Cadastros pendentes</h3><p>Buscamos as informações que faltam para sua equipe liberar o anúncio.</p></div>
+      <div class="campanha"><h3>Anúncios suspensos</h3><p>Consultamos quem retirou o imóvel do mercado e pode voltar a vender.</p></div>
+      <div class="campanha"><h3>Autorização de placa</h3><p>Registramos quem aceitou, quem recusou e quem prefere conversar com o corretor.</p></div>
+      <div class="campanha"><h3>Outra finalidade</h3><p>Fotos novas, condições de negociação, permuta. Se é uma pergunta ao proprietário, vira campanha.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="faixa escura" id="preco">
+  <div class="wrap">
+    <div class="cabeca">
+      <p class="rotulo">Preço</p>
+      <h2>Um preço só, para qualquer campanha.</h2>
+      <p>Sem pacote fechado. Você paga pelo que for disparado.</p>
+    </div>
+    <div class="preco">
+      <div class="placa">
+        <span class="valor">R$ 1,98</span>
+        <span class="por">por disparo</span>
+        <ul>
+          <li>500, 1.000 ou até 2.000 disparos por dia</li>
+          <li>Qualquer finalidade pelo mesmo valor</li>
+          <li>Conversa e registro no CRM</li>
+        </ul>
+      </div>
+      <div class="calc">
+        <fieldset>
+          <legend>Disparos por dia</legend>
+          <div class="volumes">
+            <label><input type="radio" name="volume" id="vol-500" value="500"><span>500</span></label>
+            <label><input type="radio" name="volume" id="vol-1000" value="1000" checked><span>1.000</span></label>
+            <label><input type="radio" name="volume" id="vol-2000" value="2000"><span>2.000</span></label>
+          </div>
+        </fieldset>
+        <div>
+          <label class="t" for="carteira-tamanho">Proprietários na sua lista</label>
+          <input type="number" id="carteira-tamanho" min="1" step="1" value="2000" inputmode="numeric">
+        </div>
+        <dl class="saida" aria-live="polite">
+          <div><dt>Custo por dia</dt><dd id="s-dia">R$ 1.980,00</dd></div>
+          <div><dt>Primeiro contato da lista</dt><dd id="s-total">R$ 3.960,00</dd></div>
+          <div><dt>Tempo para falar com todos</dt><dd id="s-dias">2 dias</dd></div>
+        </dl>
+      </div>
+    </div>
+    <p class="nota">Cálculo: disparos × R$ 1,98. O volume diário depende do limite da conta de WhatsApp da imobiliária.</p>
+  </div>
+</section>
+
+<section class="faixa clara" id="potencial">
+  <div class="wrap">
+    <div class="cabeca">
+      <p class="rotulo">Potencial da carteira</p>
+      <h2>Sua carteira tem mais oportunidade do que parece.</h2>
+    </div>
+    <div class="refs">
+      <div class="ref"><b>18%</b><h3>Autorizações de placa</h3><p>Taxa de referência em campanhas de pedido de autorização para instalar placa.</p></div>
+      <div class="ref"><b>15%</b><h3>Suspensos que voltam</h3><p>Taxa de referência em campanhas de recuperação de imóveis suspensos. Em uma base de 2.000, seriam 300 anúncios.</p></div>
+      <div class="ref"><b>60 dias</b><h3>Ciclo de revisão</h3><p>Intervalo entre uma revisão e outra da mesma carteira.</p></div>
+    </div>
+    <p class="nota">Os percentuais são referências da experiência profissional anterior do fundador. Não são garantia de reativação, venda ou faturamento. O resultado varia conforme o perfil e as condições de cada carteira.</p>
+  </div>
+</section>
+
+<section class="faixa escura" id="seguranca">
+  <div class="wrap duas">
+    <div>
+      <div class="cabeca">
+        <p class="rotulo">Segurança</p>
+        <h2>Sua base é sua. Ponto.</h2>
+        <p>A carteira de proprietários é um dos ativos mais importantes de uma imobiliária. A confidencialidade faz parte da operação.</p>
+      </div>
+      <ul class="lista">
+        <li><b>Confidencialidade em contrato</b><span>Sua carteira não é vendida, compartilhada nem usada para captação de terceiros.</span></li>
+        <li><b>Carteiras separadas</b><span>A base e as conversas ficam separadas por imobiliária.</span></li>
+        <li><b>Você define os acessos</b><span>O que cada corretor, gerente e diretor pode consultar.</span></li>
+        <li><b>LGPD e descadastro</b><span>Quem pede para não ser mais contatado sai das campanhas e o pedido fica registrado.</span></li>
+        <li><b>WhatsApp oficial</b><span>A API oficial e as boas práticas reduzem o risco de restrição da linha. Nenhuma operação garante ausência de bloqueio.</span></li>
+      </ul>
+    </div>
+    <aside class="fundador">
+      <p class="rotulo">Quem faz</p>
+      <h3>Feito por quem conhece a rotina imobiliária.</h3>
+      <p>A AtivaCarteira nasceu de mais de 25 anos na área comercial, seis deles na gestão de equipes de vendas imobiliárias.</p>
+      <p>Conhecemos o trabalho de manter milhares de imóveis atualizados, acompanhar proprietários e garantir que o corretor tenha informação confiável para negociar.</p>
+      <p class="ass">Breno Leardini · Fundador</p>
+    </aside>
+  </div>
+</section>
+
+<section class="faixa branca" id="duvidas">
+  <div class="wrap">
+    <div class="cabeca">
+      <p class="rotulo">Dúvidas</p>
+      <h2>Perguntas diretas</h2>
+    </div>
+    <div class="duvidas">
+      <details><summary>Vocês vendem minha base?</summary><p>Não. Usamos os dados só para o serviço contratado, com confidencialidade em contrato e acesso limitado.</p></details>
+      <details><summary>Preciso trocar de CRM?</summary><p>Não. Trabalhamos dentro do seu sistema. Preço, disponibilidade e histórico ficam lá. A compatibilidade do seu CRM é confirmada na implantação.</p></details>
+      <details><summary>Vocês usam o número de WhatsApp da minha imobiliária?</summary><p>Sim. As conversas saem do número e com o nome da sua imobiliária.</p></details>
+      <details><summary>O que acontece com quem não responde?</summary><p>Fazemos uma segunda tentativa em até 24 horas. Se ainda assim não houver resposta, a ficha continua pendente de confirmação e o proprietário entra em uma lista para sua equipe.</p></details>
+      <details><summary>Vocês garantem venda?</summary><p>Não. Garantimos o processo: proprietário contatado, resposta registrada e CRM atualizado.</p></details>
+      <details><summary>Vocês também são uma imobiliária?</summary><p>Não. Prestamos o serviço de operação de carteira para imobiliárias. Não vendemos imóveis nem captamos para nós.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="faixa clara" id="formulario">
+  <div class="wrap contato">
+    <div class="lado">
+      <p class="rotulo">Avaliação da carteira</p>
+      <h2>Quantos imóveis da sua carteira estão prontos para vender?</h2>
+      <p>Preencha os dados da imobiliária. Breno Leardini retorna pelo WhatsApp para entender a carteira e montar a primeira campanha.</p>
+      <p>WhatsApp<br><span class="fone">(11) 97695-8720</span></p>
+    </div>
+
+    <div>
+      <form id="form-avaliacao" novalidate>
+        <div class="linha">
+          <div class="campo"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
+          <div class="campo"><label for="f-imobiliaria">Imobiliária</label><input id="f-imobiliaria" name="imobiliaria" autocomplete="organization" required></div>
+        </div>
+        <div class="linha">
+          <div class="campo"><label for="f-whats">WhatsApp</label><input id="f-whats" name="whats" type="tel" autocomplete="tel" placeholder="(11) 90000-0000" required></div>
+          <div class="campo"><label for="f-cidade">Cidade</label><input id="f-cidade" name="cidade" autocomplete="address-level2"></div>
+        </div>
+        <div class="linha">
+          <div class="campo"><label for="f-tamanho">Imóveis na carteira</label>
+            <select id="f-tamanho" name="tamanho" required>
+              <option value="">Selecione</option>
+              <option>Até 500</option>
+              <option>500 a 1.000</option>
+              <option>1.000 a 2.000</option>
+              <option>2.000 a 5.000</option>
+              <option>Mais de 5.000</option>
+            </select>
+          </div>
+          <div class="campo"><label for="f-crm">CRM que você usa</label><input id="f-crm" name="crm" placeholder="Ex.: Imoview"></div>
+        </div>
+        <fieldset class="grupo">
+          <legend>O que você quer resolver primeiro?</legend>
+          <div class="opcoes">
+            <label><input type="checkbox" id="f-o1" name="objetivo" value="Atualização de preço e disponibilidade"><span>Atualização</span></label>
+            <label><input type="checkbox" id="f-o2" name="objetivo" value="Cadastros pendentes"><span>Pendentes</span></label>
+            <label><input type="checkbox" id="f-o3" name="objetivo" value="Anúncios suspensos"><span>Suspensos</span></label>
+            <label><input type="checkbox" id="f-o4" name="objetivo" value="Autorização de placa"><span>Placas</span></label>
+            <label><input type="checkbox" id="f-o5" name="objetivo" value="Outra finalidade"><span>Outra</span></label>
+          </div>
+        </fieldset>
+        <p class="erro" id="form-erro" role="alert" hidden></p>
+        <button class="btn" type="submit">Pedir avaliação da carteira</button>
+      </form>
+
+      <div class="pronto" id="form-pronto" hidden>
+        <h3>Falta um passo: envie o pedido pelo WhatsApp.</h3>
+        <pre id="form-resumo"></pre>
+        <div class="acoes">
+          <a class="btn" id="form-link" href="https://wa.me/5511976958720" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+          <button class="btn fraco" type="button" id="form-copiar">Copiar texto</button>
+          <button class="btn fraco" type="button" id="form-voltar">Corrigir dados</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="rodape">
+  <div class="wrap">
+    <span>AtivaCarteira · Operação de carteira para imobiliárias</span>
+    <span>ativacarteira.com.br · WhatsApp (11) 97695-8720</span>
   </div>
 </footer>
 
-<div class="fm-overlay" id="fmOverlay" hidden>
-  <form class="fm" id="fmForm" aria-label="Conte sobre a sua imobiliária">
-    <div class="fm-head">
-      <h3>Conte sobre a sua imobiliária</h3>
-      <button type="button" class="fm-close" id="fmClose" aria-label="Fechar formulário">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
-      </button>
-    </div>
-    <div class="fm-grid">
-      <div><label class="fl" for="fm-name">Nome</label><input id="fm-name" name="name" type="text" autocomplete="name"></div>
-      <div><label class="fl" for="fm-agency">Nome da imobiliária</label><input id="fm-agency" name="agency" type="text" autocomplete="organization"></div>
-      <div><label class="fl" for="fm-phone">WhatsApp</label><input id="fm-phone" name="phone" type="tel" autocomplete="tel"></div>
-      <div><label class="fl" for="fm-city">Cidade</label><input id="fm-city" name="city" type="text"></div>
-      <div><label class="fl" for="fm-crm">CRM utilizado</label><input id="fm-crm" name="crm" type="text"></div>
-      <div><label class="fl" for="fm-active">Quantidade de imóveis ativos</label><input id="fm-active" name="active" type="number" min="0" inputmode="numeric"></div>
-      <div class="full"><label class="fl" for="fm-susp">Quantidade aproximada de imóveis suspensos</label><input id="fm-susp" name="susp" type="number" min="0" inputmode="numeric"></div>
-    </div>
-    <fieldset>
-      <legend>Qual é o principal desafio da sua imobiliária atualmente?</legend>
-      <div class="opts">
-        <label class="opt"><input type="radio" name="desafio" value="Manter a carteira atualizada">Manter a carteira atualizada</label>
-        <label class="opt"><input type="radio" name="desafio" value="Recuperar imóveis suspensos">Recuperar imóveis suspensos</label>
-        <label class="opt"><input type="radio" name="desafio" value="Conseguir autorização para placas">Conseguir autorização para placas</label>
-        <label class="opt"><input type="radio" name="desafio" value="Melhorar os anúncios">Melhorar os anúncios</label>
-        <label class="opt"><input type="radio" name="desafio" value="Revisar preços">Revisar preços</label>
-        <label class="opt"><input type="radio" name="desafio" value="Reduzir custos operacionais">Reduzir custos operacionais</label>
-        <label class="opt"><input type="radio" name="desafio" value="Melhorar a comunicação pelo WhatsApp">Melhorar a comunicação pelo WhatsApp</label>
-        <label class="opt"><input type="radio" name="desafio" value="Todos os anteriores">Todos os anteriores</label>
-      </div>
-    </fieldset>
-    <label class="auth"><input type="checkbox" id="fm-auth"><span>Autorizo o contato da AtivaCarteira sobre o serviço.</span></label>
-    <p class="privacy">Suas respostas são usadas só para esse atendimento, conforme a LGPD.</p>
-    <p class="fm-error" id="fmError" role="alert" hidden></p>
-    <button type="submit" class="btn btn-yellow">Quero conhecer a solução</button>
-  </form>
-</div>
-
 <script>
 (function(){
-  var btn=document.getElementById('menuBtn'),menu=document.getElementById('menu');
-  if(btn&&menu){
-    btn.addEventListener('click',function(){
-      var open=menu.classList.toggle('open');
-      btn.setAttribute('aria-expanded',open?'true':'false');
-      btn.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');
-    });
-    menu.addEventListener('click',function(e){
-      if(e.target.closest('a')){menu.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Abrir menu');}
-    });
+  var PRECO = 1.98;
+  var brl = new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+  var tam = document.getElementById('carteira-tamanho');
+  function calcular(){
+    var vol = +document.querySelector('input[name=volume]:checked').value;
+    var n = Math.max(0, Math.floor(+tam.value || 0));
+    var dias = n ? Math.ceil(n / vol) : 0;
+    document.getElementById('s-dia').textContent = brl.format(vol * PRECO);
+    document.getElementById('s-total').textContent = brl.format(n * PRECO);
+    document.getElementById('s-dias').textContent = dias + (dias === 1 ? ' dia' : ' dias');
   }
+  document.querySelectorAll('input[name=volume]').forEach(function(r){ r.addEventListener('change', calcular); });
+  tam.addEventListener('input', calcular);
+  calcular();
 
-  /* fade-in discreto na rolagem: o estado oculto só é aplicado via JS ao
-     que está abaixo da dobra; um timer de segurança revela tudo. */
-  var revealEls=Array.prototype.slice.call(document.querySelectorAll('.reveal'));
-  if('IntersectionObserver' in window && revealEls.length){
-    var vh=window.innerHeight;
-    var pending=revealEls.filter(function(el){return el.getBoundingClientRect().top>vh*0.92;});
-    pending.forEach(function(el){el.classList.add('pre');});
-    var reveal=function(el){el.classList.remove('pre');el.classList.add('in');};
-    var io=new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(en.isIntersecting){reveal(en.target);io.unobserve(en.target);}
-      });
-    },{threshold:0.05,rootMargin:'0px 0px 48px 0px'});
-    pending.forEach(function(el){io.observe(el);});
-    setTimeout(function(){pending.forEach(reveal);},4000);
-  }
-
-  /* calculadora de recuperação de suspensos */
-  var range=document.getElementById('rcRange'),num=document.getElementById('rcNum'),avgIn=document.getElementById('rcAvg');
-  var outSusp=document.getElementById('outSusp'),outRec=document.getElementById('outRec'),outAvg=document.getElementById('outAvg'),outVgv=document.getElementById('outVgv');
-  function fmtInt(n){return n.toLocaleString('pt-BR');}
-  function fmtBRL(n){return 'R$ '+Math.round(n).toLocaleString('pt-BR');}
-  function fmtVGV(v){
-    if(v>=1e9){var b=v/1e9;return 'R$ '+b.toLocaleString('pt-BR',{maximumFractionDigits:2})+(b===1?' bilhão':' bilhões');}
-    if(v>=1e6){var m=v/1e6;return 'R$ '+m.toLocaleString('pt-BR',{maximumFractionDigits:2})+(m===1?' milhão':' milhões');}
-    return fmtBRL(v);
-  }
-  function avgVal(){var d=(avgIn.value||'').replace(/\D/g,'');return d?parseInt(d,10):0;}
-  function clampSusp(n){if(isNaN(n))return 100;return Math.min(50000,Math.max(100,Math.round(n)));}
-  function calc(){
-    var susp=clampSusp(parseInt(num.value,10));
-    var rec=Math.round(susp*0.15),avg=avgVal();
-    outSusp.textContent=fmtInt(susp);
-    outRec.textContent=fmtInt(rec);
-    outAvg.textContent=fmtBRL(avg);
-    outVgv.textContent=fmtVGV(rec*avg);
-  }
-  if(range&&num&&avgIn){
-    range.addEventListener('input',function(){num.value=range.value;calc();});
-    num.addEventListener('input',function(){var v=parseInt(num.value,10);if(!isNaN(v)){range.value=clampSusp(v);}calc();});
-    num.addEventListener('blur',function(){num.value=clampSusp(parseInt(num.value,10));range.value=num.value;calc();});
-    avgIn.addEventListener('input',function(){
-      var d=avgIn.value.replace(/\D/g,'').slice(0,9);
-      avgIn.value=d?fmtInt(parseInt(d,10)):'';
-      calc();
-    });
-    calc();
-  }
-
-  /* formulário de qualificação -> WhatsApp */
-  var overlay=document.getElementById('fmOverlay'),form=document.getElementById('fmForm');
-  function openForm(){overlay.hidden=false;document.body.style.overflow='hidden';var f=document.getElementById('fm-name');if(f)f.focus();}
-  function closeForm(){overlay.hidden=true;document.body.style.overflow='';}
-  document.querySelectorAll('[data-form]').forEach(function(a){
-    a.addEventListener('click',function(e){e.preventDefault();openForm();});
-  });
-  document.getElementById('fmClose').addEventListener('click',closeForm);
-  overlay.addEventListener('click',function(e){if(e.target===overlay)closeForm();});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!overlay.hidden)closeForm();});
-  form.addEventListener('submit',function(e){
+  var form = document.getElementById('form-avaliacao');
+  var pronto = document.getElementById('form-pronto');
+  var erro = document.getElementById('form-erro');
+  var resumo = document.getElementById('form-resumo');
+  form.addEventListener('submit', function(e){
     e.preventDefault();
-    var err=document.getElementById('fmError');
-    var name=document.getElementById('fm-name').value.trim();
-    var agency=document.getElementById('fm-agency').value.trim();
-    var phone=document.getElementById('fm-phone').value.trim();
-    if(!name||!agency||!phone){err.textContent='Preencha nome, imobiliária e WhatsApp para continuar.';err.hidden=false;return;}
-    if(!document.getElementById('fm-auth').checked){err.textContent='Marque a autorização de contato para continuar.';err.hidden=false;return;}
-    err.hidden=true;
-    function row(id){var el=document.getElementById(id);return el?el.value.trim():'';}
-    function lab(id){var el=document.querySelector('label[for="'+id+'"]');return el?el.textContent.trim():'';}
-    var lines=['Olá! Quero conhecer a solução da AtivaCarteira.','',
-      lab('fm-name')+': '+name,
-      lab('fm-agency')+': '+agency,
-      lab('fm-phone')+': '+phone];
-    if(row('fm-city'))lines.push(lab('fm-city')+': '+row('fm-city'));
-    if(row('fm-crm'))lines.push(lab('fm-crm')+': '+row('fm-crm'));
-    if(row('fm-active'))lines.push(lab('fm-active')+': '+row('fm-active'));
-    if(row('fm-susp'))lines.push(lab('fm-susp')+': '+row('fm-susp'));
-    var desafio=form.querySelector('input[name="desafio"]:checked');
-    if(desafio){var leg=form.querySelector('legend');lines.push((leg?leg.textContent.trim():'')+' '+desafio.value);}
-    window.open('https://wa.me/5511939476347?text='+encodeURIComponent(lines.join('\n')),'_blank');
-    closeForm();
+    var d = new FormData(form);
+    var faltam = [];
+    if(!String(d.get('nome')).trim()) faltam.push('seu nome');
+    if(!String(d.get('imobiliaria')).trim()) faltam.push('a imobiliária');
+    if(String(d.get('whats')).replace(/\D/g,'').length < 10) faltam.push('um WhatsApp com DDD');
+    if(!d.get('tamanho')) faltam.push('o tamanho da carteira');
+    if(faltam.length){
+      erro.textContent = 'Informe ' + faltam.join(', ') + '.';
+      erro.hidden = false;
+      return;
+    }
+    erro.hidden = true;
+    var linhas = [
+      'Olá, Breno! Quero avaliar minha carteira na AtivaCarteira.',
+      'Nome: ' + String(d.get('nome')).trim(),
+      'Imobiliária: ' + String(d.get('imobiliaria')).trim(),
+      'WhatsApp: ' + String(d.get('whats')).trim()
+    ];
+    if(String(d.get('cidade')).trim()) linhas.push('Cidade: ' + String(d.get('cidade')).trim());
+    linhas.push('Imóveis na carteira: ' + d.get('tamanho'));
+    if(String(d.get('crm')).trim()) linhas.push('CRM: ' + String(d.get('crm')).trim());
+    var obj = d.getAll('objetivo');
+    if(obj.length) linhas.push('Quero resolver: ' + obj.join(', '));
+    var texto = linhas.join('\n');
+    resumo.textContent = texto;
+    document.getElementById('form-link').href = 'https://wa.me/5511976958720?text=' + encodeURIComponent(texto);
+    form.hidden = true;
+    pronto.hidden = false;
+  });
+  document.getElementById('form-voltar').addEventListener('click', function(){
+    pronto.hidden = true; form.hidden = false;
+  });
+  document.getElementById('form-copiar').addEventListener('click', function(){
+    var b = this;
+    function selecionar(){
+      var r = document.createRange(); r.selectNodeContents(resumo);
+      var s = getSelection(); s.removeAllRanges(); s.addRange(r);
+      b.textContent = 'Texto selecionado';
+    }
+    try{
+      navigator.clipboard.writeText(resumo.textContent).then(function(){ b.textContent = 'Copiado'; }, selecionar);
+    }catch(_){ selecionar(); }
   });
 })();
 </script>
+
 </body>
 </html>
