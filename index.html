@@ -111,8 +111,8 @@ a{color:inherit}
 /* passos */
 .passos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.2rem;counter-reset:p}
 .passos li{counter-increment:p;display:grid;gap:.6rem;align-content:start;border-top:3px solid var(--amarelo);padding-top:1rem}
-.passos li::before{content:counter(p,decimal-leading-zero);font-family:var(--mono);font-weight:600;color:var(--amarelo);font-size:.9rem}
-.passos p{color:var(--cinza-300);font-size:.95rem}
+.passos li::before{content:counter(p,decimal-leading-zero);font-family:var(--mono);font-weight:600;color:var(--preto);font-size:.9rem}
+.passos p{color:var(--cinza-600);font-size:.95rem}
 @media (max-width:980px){.passos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.passos{grid-template-columns:minmax(0,1fr)}}
 
@@ -215,7 +215,6 @@ form .btn{border-color:var(--preto);justify-self:start}
   <div class="wrap">
     <a class="marca" href="#topo"><i></i>ATIVACARTEIRA</a>
     <nav aria-label="Seções">
-      <a href="#dores">O problema</a>
       <a href="#como-funciona">Como funciona</a>
       <a href="#preco">Preço</a>
       <a href="#duvidas">Dúvidas</a>
@@ -264,40 +263,7 @@ form .btn{border-color:var(--preto);justify-self:start}
   </div>
 </section>
 
-<section class="faixa branca" id="dores">
-  <div class="wrap">
-    <div class="cabeca">
-      <p class="rotulo">O problema</p>
-      <h2>Anúncio desatualizado custa dinheiro todo mês.</h2>
-      <p>Sua imobiliária paga portal, tráfego e equipe para atrair compradores. Quantos dos seus imóveis estão prontos para vender hoje?</p>
-    </div>
-    <div class="dores">
-      <div class="dor">
-        <span class="custa">Custa leads</span>
-        <h3>Carteira desatualizada</h3>
-        <p>O comprador chama por um imóvel que já foi vendido, saiu do mercado ou mudou de preço. O lead esfria e o anúncio continua ocupando espaço no portal.</p>
-      </div>
-      <div class="dor">
-        <span class="custa">Custa vendas</span>
-        <h3>Corretor perde tempo</h3>
-        <p>Horas de contato repetitivo com proprietário e de correção de cadastro. É tempo que sai do atendimento e da negociação.</p>
-      </div>
-      <div class="dor">
-        <span class="custa">Custa carteira</span>
-        <h3>Imóveis parados</h3>
-        <p>Cadastros pendentes que nunca viraram anúncio e imóveis suspensos cujo dono voltou a querer vender. Ninguém perguntou de novo.</p>
-      </div>
-      <div class="dor">
-        <span class="custa">Custa folha</span>
-        <h3>Custo de estagiário</h3>
-        <p>Contratar alguém só para atualizar a base significa salário, treinamento e supervisão. Quando a pessoa sai, a carteira volta a envelhecer.</p>
-      </div>
-    </div>
-    <p class="pergunta">Enquanto sua equipe atualiza cadastros, quem está vendendo?</p>
-  </div>
-</section>
-
-<section class="faixa escura" id="como-funciona">
+<section class="faixa branca" id="como-funciona">
   <div class="wrap">
     <div class="cabeca">
       <p class="rotulo">Como funciona</p>
