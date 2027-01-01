@@ -80,7 +80,7 @@ a{color:inherit}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.75rem}
 .marca{font-family:var(--display);font-stretch:120%;font-weight:900;font-size:1.05rem;letter-spacing:.04em;text-decoration:none;display:flex;align-items:center;gap:.55rem}
 .marca i{display:block;width:14px;height:14px;background:var(--amarelo)}
-.marca img{height:36px;width:auto;display:block}
+.marca img{width:170px;max-width:44vw;height:auto;display:block}
 .topo nav{display:flex;gap:1.4rem;font-size:.92rem}
 .topo nav a{text-decoration:none;color:var(--cinza-300)}
 .topo nav a:hover{color:var(--branco)}
@@ -179,6 +179,8 @@ dl{margin:0}
 .lista span{color:var(--cinza-600);font-size:.96rem}
 .fundador{border:1px solid var(--cinza-600);border-radius:var(--raio);padding:1.6rem;display:grid;gap:.9rem;align-content:start}
 .fundador p{color:var(--cinza-600)}
+.logo-quemfaz{width:100%;height:auto;display:block}
+.logo-simbolo{width:250px;max-width:60vw;height:auto;display:block;margin-bottom:1.4rem}
 .fundador .ass{font-family:var(--mono);font-size:.82rem;color:var(--preto)}
 @media (max-width:800px){.duas{grid-template-columns:minmax(0,1fr)}}
 
@@ -220,7 +222,11 @@ form .btn{border-color:var(--preto);justify-self:start}
 
 .rodape{background:var(--preto);color:var(--cinza-300);font-size:.88rem}
 .rodape .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem;padding-block:1.6rem}
-.logo-rodape{height:42px;width:auto;display:block}
+.rodape .banda{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:2rem;padding-block:2.4rem 1.6rem}
+.logo-rodape-grande{width:100%;max-width:560px;height:auto;display:block}
+.frase-rodape{font-family:var(--display);font-weight:800;font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.3;color:var(--branco)}
+.rodape .linha-rodape{border-top:1px solid var(--cinza-900)}
+@media (max-width:700px){.rodape .banda{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -337,6 +343,7 @@ form .btn{border-color:var(--preto);justify-self:start}
       </ul>
     </div>
     <aside class="fundador">
+      <img class="logo-quemfaz" src="/logo-horizontal-claro.webp" alt="AtivaCarteira" width="1000" height="474">
       <p class="rotulo">Quem faz</p>
       <h3>Feito por quem conhece a rotina imobiliária.</h3>
       <p>A AtivaCarteira nasceu de mais de 25 anos na área comercial, seis deles na gestão de equipes de vendas imobiliárias.</p>
@@ -367,6 +374,7 @@ form .btn{border-color:var(--preto);justify-self:start}
 <section class="faixa clara" id="formulario">
   <div class="wrap contato">
     <div class="lado">
+      <img class="logo-simbolo" src="/logo-simbolo-claro.webp" alt="AtivaCarteira" width="600" height="562">
       <p class="rotulo">Avaliação da carteira</p>
       <h2>Quantos imóveis da sua carteira estão prontos para vender?</h2>
     </div>
@@ -422,8 +430,11 @@ form .btn{border-color:var(--preto);justify-self:start}
 </section>
 
 <footer class="rodape">
-  <div class="wrap">
-    <img class="logo-rodape" src="/logo-horizontal-preto.webp" alt="AtivaCarteira" width="800" height="380">
+  <div class="wrap banda">
+    <img class="logo-rodape-grande" src="/logo-horizontal-preto.webp" alt="AtivaCarteira" width="800" height="380">
+    <p class="frase-rodape">Sua equipe atende.<br>A gente mantém a carteira em dia.</p>
+  </div>
+  <div class="wrap linha-rodape">
     <span>AtivaCarteira · Operação de carteira para imobiliárias</span>
     <span>ativacarteira.com.br · WhatsApp (11) 97695-8720</span>
   </div>
