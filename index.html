@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>body{margin:0}[hidden]{display:none!important}</style>
 <title>AtivaCarteira</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0c0c0b">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ativacarteira.com.br/">
+<meta property="og:title" content="AtivaCarteira — Operação de carteira para imobiliárias">
+<meta property="og:description" content="Falamos com os proprietários pelo WhatsApp da sua imobiliária e atualizamos preço e disponibilidade no seu CRM.">
+<meta property="og:image" content="https://ativacarteira.com.br/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ativacarteira.com.br/og-image.jpg">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-N8RVJ3EMHJ"></script>
 <script>
@@ -67,6 +80,7 @@ a{color:inherit}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.75rem}
 .marca{font-family:var(--display);font-stretch:120%;font-weight:900;font-size:1.05rem;letter-spacing:.04em;text-decoration:none;display:flex;align-items:center;gap:.55rem}
 .marca i{display:block;width:14px;height:14px;background:var(--amarelo)}
+.marca img{height:36px;width:auto;display:block}
 .topo nav{display:flex;gap:1.4rem;font-size:.92rem}
 .topo nav a{text-decoration:none;color:var(--cinza-300)}
 .topo nav a:hover{color:var(--branco)}
@@ -205,7 +219,8 @@ form .btn{border-color:var(--preto);justify-self:start}
 @media (max-width:520px){.linha{grid-template-columns:minmax(0,1fr)}}
 
 .rodape{background:var(--preto);color:var(--cinza-300);font-size:.88rem}
-.rodape .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;padding-block:1.6rem}
+.rodape .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem;padding-block:1.6rem}
+.logo-rodape{height:42px;width:auto;display:block}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -213,7 +228,7 @@ form .btn{border-color:var(--preto);justify-self:start}
 
 <div class="topo" id="topo">
   <div class="wrap">
-    <a class="marca" href="#topo"><i></i>ATIVACARTEIRA</a>
+    <a class="marca" href="#topo"><img src="/logo-horizontal-preto.webp" alt="AtivaCarteira" width="800" height="380"></a>
     <nav aria-label="Seções">
       <a href="#como-funciona">Como funciona</a>
       <a href="#preco">Preço</a>
@@ -418,6 +433,7 @@ form .btn{border-color:var(--preto);justify-self:start}
 
 <footer class="rodape">
   <div class="wrap">
+    <img class="logo-rodape" src="/logo-horizontal-preto.webp" alt="AtivaCarteira" width="800" height="380">
     <span>AtivaCarteira · Operação de carteira para imobiliárias</span>
     <span>ativacarteira.com.br · WhatsApp (11) 97695-8720</span>
   </div>
